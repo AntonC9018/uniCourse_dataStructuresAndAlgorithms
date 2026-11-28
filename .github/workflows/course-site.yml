@@ -56,18 +56,30 @@ jobs:
           include-hidden-files: true
 
   # The tracer and player from the visualizations submodule, tested in the toolchain
-  # the course flake pins. The two suites run as parallel jobs. Nix substitutes
-  # from cache.nixos.org directly: a GitHub Actions store cache uploaded each path
-  # serially and stretched the job past ten minutes.
+  # the course flake pins. The tracer suite is sharded across parallel jobs so wall
+  # time stays bounded as tests grow. Nix substitutes from cache.nixos.org directly:
+  # a GitHub Actions store cache uploaded each path serially and stretched the job
+  # past ten minutes.
   visualization-tests:
     strategy:
       matrix:
         include:
-          - suite: tracer
+          - label: tracer 1/3
+            suite: tracer
+            shard: 1/3
             shell: .#visualizations
-          - suite: player
+          - label: tracer 2/3
+            suite: tracer
+            shard: 2/3
+            shell: .#visualizations
+          - label: tracer 3/3
+            suite: tracer
+            shard: 3/3
+            shell: .#visualizations
+          - label: player
+            suite: player
             shell: .
-    name: visualization-tests (${{ matrix.suite }})
+    name: visualization-tests (${{ matrix.label }})
     runs-on: ubuntu-latest
     steps:
       - name: Checkout course
@@ -79,13 +91,22 @@ jobs:
         uses: DeterminateSystems/nix-installer-action@3138316df39ed29be04236d7ffc686fa525866aa # v23
 
       # Chromium comes from the flake, so Playwright downloads no browser.
+      - name: Cache visualization npm packages
+        if: matrix.suite == 'player'
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: ~/.npm
+          key: visualizations-npm-${{ runner.os }}-${{ hashFiles('visualizations/package-lock.json') }}
+
       - name: Install player dependencies
         if: matrix.suite == 'player'
         env:
           PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
         run: nix develop . --command npm ci --prefix visualizations --no-audit --no-fund
 
-      - name: ${{ matrix.suite }} tests
+      - name: ${{ matrix.label }} tests
+        env:
+          TEST_SHARD: ${{ matrix.shard }}
         run: nix develop ${{ matrix.shell }} --command npm run test:${{ matrix.suite }} --prefix visualizations
 
   deploy:
