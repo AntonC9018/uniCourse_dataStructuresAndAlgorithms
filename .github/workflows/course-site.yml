@@ -105,12 +105,9 @@ jobs:
         run: nix develop . --command npm ci --prefix visualizations --no-audit --no-fund
 
       - name: ${{ matrix.label }} tests
-        run: |
-          if [ -n "${{ matrix.shard }}" ]; then
-            nix develop ${{ matrix.shell }} --command npm run test:${{ matrix.suite }} --prefix visualizations -- --test-shard=${{ matrix.shard }}
-          else
-            nix develop ${{ matrix.shell }} --command npm run test:${{ matrix.suite }} --prefix visualizations
-          fi
+        env:
+          TEST_SHARD: ${{ matrix.shard }}
+        run: nix develop ${{ matrix.shell }} --command npm run test:${{ matrix.suite }} --prefix visualizations
 
   deploy:
     # CI-4: pushes to master only (direct commits + PR merges). PRs never
