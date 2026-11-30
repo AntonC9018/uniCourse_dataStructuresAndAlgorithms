@@ -8,6 +8,26 @@ slug: en/cpp/labs/modeling
 
 - [Video](https://www.youtube.com/watch?v=6JtlzvwhHr0&list=PL4sUOB8DjVlWUcSaCu0xPcK7rYeRwGpl7&index=29)
 
+## Concepts
+
+- Property
+- Field
+- Structure
+- A structure as a model of a real-world object
+
+A *property* is a characteristic of a real-world object that is useful to the program modeling it:
+the price of a menu item, the quantity a customer ordered, the name of a customer.
+Properties belong to the problem domain, not to the code.
+
+A program usually models a property with a *field*:
+a named piece of data declared inside a structure.
+Only the properties the program actually needs become fields.
+For example, the total cost can be computed from the quantities and prices,
+so the program does not have to store it as a field.
+
+> Do not confuse this with an OOP *property*, which is a getter or setter method
+> that accesses a field.
+
 ## Task
 
 The menu contains 3 items: a drink, a first course, and a second course.
@@ -15,6 +35,7 @@ Each of them has a different price (for example: 10, 20, 30).
 
 A customer can order any quantity of each of these items.
 There are 2 customers, and each orders a different combination of items.
+The prices and the ordered quantities are the *properties* that the program must model.
 
 1. Represent this situation in a program.
    Display the cost of each customer's order.
@@ -51,10 +72,13 @@ There are 2 customers, and each orders a different combination of items.
    Within the blocks, use variables with the same names.
 
 3. Create a structure to hold the prices.
+   A price is a property of a menu item, so the three prices become fields of one structure.
    Use a variable of this type to refer to item prices instead of referring to each price directly.
    This way, all prices will be logically grouped in one variable.
 
 4. Create a structure to represent a customer's choice.
+   The quantity of each ordered item is a property of the customer's order,
+   so it becomes a field of this structure.
 
 5. Write a function that calculates a customer's total and takes prices and a customer's choice as parameters.
 
