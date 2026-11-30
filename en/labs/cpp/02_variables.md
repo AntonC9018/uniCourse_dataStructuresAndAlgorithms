@@ -269,7 +269,7 @@ The compiler reports a type incompatibility error.
 You cannot write the string literal `"abc"` to a cell that stores an `int`.
 </details>
 
-### 8. Reversing the output expression
+### 8. Reversing the output statement
 
 ```cpp
 "ggg" >> std::cout;
