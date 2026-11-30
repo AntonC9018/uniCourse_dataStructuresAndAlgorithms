@@ -22,7 +22,7 @@ slug: ru/cpp/labs/flow-control
 ```cpp
 if (true)
 {
-   std::cout << "Hello" << std::endl;
+    std::cout << "Hello" << std::endl;
 }
 ```
 
@@ -36,7 +36,7 @@ if (true)
 ```cpp
 if (false)
 {
-   std::cout << "Hello" << std::endl;
+    std::cout << "Hello" << std::endl;
 }
 ```
 
@@ -51,13 +51,13 @@ if (false)
 bool execute = true;
 if (execute)
 {
-   std::cout << "Hello" << std::endl;
+    std::cout << "Hello" << std::endl;
 }
 
 bool notExecute = !execute;
 if (notExecute)
 {
-   std::cout << "Not executed" << std::endl;
+    std::cout << "Not executed" << std::endl;
 }
 ```
 
@@ -71,15 +71,15 @@ if (notExecute)
 ```cpp
 if (1)
 {
-   std::cout << "1" << std::endl;
+    std::cout << "1" << std::endl;
 }
 if (123)
 {
-   std::cout << "123" << std::endl;
+    std::cout << "123" << std::endl;
 }
 if (0)
 {
-   std::cout << "0" << std::endl;
+    std::cout << "0" << std::endl;
 }
 ```
 
@@ -95,25 +95,25 @@ if (0)
 int* a { nullptr };
 if (a)
 {
-   std::cout << "a is true" << std::endl;
+    std::cout << "a is true" << std::endl;
 }
 
 int b {};
 int* pb { &b };
 if (pb)
 {
-   std::cout << "pb is true" << std::endl;
+    std::cout << "pb is true" << std::endl;
 }
 if (b)
 {
-   std::cout << "b is true" << std::endl;
+    std::cout << "b is true" << std::endl;
 }
 
 bool c { false };
 bool* pc { &c };
 if (pc)
 {
-   std::cout << "pc is true" << std::endl;
+    std::cout << "pc is true" << std::endl;
 }
 ```
 
@@ -131,8 +131,8 @@ if (pc)
 ```cpp
 if (false)
 {
-   std::cout << "A" << std::endl;
-   std::cout << "B" << std::endl;
+    std::cout << "A" << std::endl;
+    std::cout << "B" << std::endl;
 }
 ```
 
@@ -145,8 +145,8 @@ if (false)
 ### 7. Без фигурных скобок
 ```cpp
 if (false)
-   std::cout << "A" << std::endl;
-   std::cout << "B" << std::endl;
+    std::cout << "A" << std::endl;
+    std::cout << "B" << std::endl;
 ```
 
 <details>
@@ -158,7 +158,7 @@ if (false)
 ```cpp
 if (false)
 {
-   std::cout << "A" << std::endl;
+    std::cout << "A" << std::endl;
 }
 std::cout << "B" << std::endl;
 ```
@@ -168,11 +168,11 @@ std::cout << "B" << std::endl;
 ```cpp
 if (false)
 {
-   std::cout << "A" << std::endl;
+    std::cout << "A" << std::endl;
 }
 else
 {
-   std::cout << "B" << std::endl;
+    std::cout << "B" << std::endl;
 }
 ```
 
@@ -187,11 +187,11 @@ else
 bool a = true;
 if (a)
 {
-   a = false;
+    a = false;
 }
 else
 {
-   std::cout << "B" << std::endl;
+    std::cout << "B" << std::endl;
 }
 ```
 
@@ -206,15 +206,15 @@ else
 ```cpp
 void F()
 {
-   if (true)
-   {
-       return;
-   }
-   else
-   {
-       std::cout << "Else" << std::endl;
-   }
-   std::cout << "After Else" << std::endl;
+    if (true)
+    {
+        return;
+    }
+    else
+    {
+        std::cout << "Else" << std::endl;
+    }
+    std::cout << "After Else" << std::endl;
 }
 ```
 
@@ -231,9 +231,9 @@ void F()
 ### 11. Код после `else`
 ```cpp
 if (true)
-   std::cout << "A" << std::endl;
+    std::cout << "A" << std::endl;
 else
-   std::cout << "B" << std::endl;
+    std::cout << "B" << std::endl;
 std::cout << "C" << std::endl;
 ```
 
@@ -246,10 +246,10 @@ std::cout << "C" << std::endl;
 ### 12. `if` без фигурных скобок, `else` — с
 ```cpp
 if (true)
-   std::cout << "A" << std::endl;
+    std::cout << "A" << std::endl;
 else
 {
-   std::cout << "B" << std::endl;
+    std::cout << "B" << std::endl;
 }
 ```
 
@@ -265,21 +265,21 @@ else
 ```cpp
 if (a)
 {
-   std::cout << "A" << std::endl;
+    std::cout << "A" << std::endl;
 }
 else
 {
-   if (b)
-   {
-       std::cout << "B" << std::endl;
-   }
-   else
-   {
-       if (c)
-       {
-           std::cout << "C" << std::endl;
-       }
-   }
+    if (b)
+    {
+        std::cout << "B" << std::endl;
+    }
+    else
+    {
+        if (c)
+        {
+            std::cout << "C" << std::endl;
+        }
+    }
 }
 ```
 
@@ -291,15 +291,15 @@ else
 ```cpp
 if (a)
 {
-   std::cout << "A" << std::endl;
+    std::cout << "A" << std::endl;
 }
 else if (b)
 {
-   std::cout << "B" << std::endl;
+    std::cout << "B" << std::endl;
 }
 else if (c)
 {
-   std::cout << "C" << std::endl;
+    std::cout << "C" << std::endl;
 }
 ```
 </details>
@@ -312,29 +312,29 @@ else if (c)
 ```cpp
 if (a)
 {
-   std::cout << "A" << std::endl;
+    std::cout << "A" << std::endl;
 }
 else
 {
-   std::cout << "After A" << std::endl;
+    std::cout << "After A" << std::endl;
 
-   if (b)
-   {
-       std::cout << "B" << std::endl;
-   }
-   else
-   {
-       std::cout << "After B" << std::endl;
+    if (b)
+    {
+        std::cout << "B" << std::endl;
+    }
+    else
+    {
+        std::cout << "After B" << std::endl;
 
-       if (c)
-       {
-           std::cout << "C" << std::endl;
-       }
-       else
-       {
-           std::cout << "After C" << std::endl;
-       }
-   }
+        if (c)
+        {
+            std::cout << "C" << std::endl;
+        }
+        else
+        {
+            std::cout << "After C" << std::endl;
+        }
+    }
 }
 ```
 
@@ -348,24 +348,24 @@ else
 ```cpp
 if (a)
 {
-   std::cout << "A" << std::endl;
+    std::cout << "A" << std::endl;
 }
 else if (b)
 {
-   std::cout << "After A" << std::endl;
-   std::cout << "B" << std::endl;
+    std::cout << "After A" << std::endl;
+    std::cout << "B" << std::endl;
 }
 else if (c)
 {
-   std::cout << "After A" << std::endl;
-   std::cout << "After B" << std::endl;
-   std::cout << "C" << std::endl;
+    std::cout << "After A" << std::endl;
+    std::cout << "After B" << std::endl;
+    std::cout << "C" << std::endl;
 }
 else
 {
-   std::cout << "After A" << std::endl;
-   std::cout << "After B" << std::endl;
-   std::cout << "After C" << std::endl;
+    std::cout << "After A" << std::endl;
+    std::cout << "After B" << std::endl;
+    std::cout << "After C" << std::endl;
 }
 ```
 </details>
@@ -382,32 +382,32 @@ else
 
 void f(bool a, bool b, bool c)
 {
-   if (a)
-   {
-       std::cout << "A" << std::endl;
-       return;
-   }
-   std::cout << "After A" << std::endl;
+    if (a)
+    {
+        std::cout << "A" << std::endl;
+        return;
+    }
+    std::cout << "After A" << std::endl;
 
-   if (b)
-   {
-       std::cout << "B" << std::endl;
-       return;
-   }
-   std::cout << "After B" << std::endl;
+    if (b)
+    {
+        std::cout << "B" << std::endl;
+        return;
+    }
+    std::cout << "After B" << std::endl;
 
-   if (c)
-   {
-       std::cout << "C" << std::endl;
-       return;
-   }
-   std::cout << "After C" << std::endl;
+    if (c)
+    {
+        std::cout << "C" << std::endl;
+        return;
+    }
+    std::cout << "After C" << std::endl;
 }
 
 int main()
 {
-   // предполагается, что a, b, c были созданы ранее ...
-   f(a, b, c);
+    // предполагается, что a, b, c были созданы ранее ...
+    f(a, b, c);
 }
 ```
 </details>
@@ -425,32 +425,32 @@ int main()
 ```cpp
 void sendWelcomeEmail(User* user)
 {
-   // Условия перечислены с увеличением вложенности.
-   if (user != nullptr)
-   {
-       if (user->IsActive)
-       {
-           if (user->EmailConfirmed)
-           {
-               // Код с самим действием спрятан в середине функции.
-               std::cout << "Sending email to " << user->email << std::endl;
-           }
-           else
-           {
-               std::cout << "Email not confirmed." << std::endl;
-           }
-       }
-       else
-       {
-           std::cout << "User is not active." << std::endl;
-       }
-   }
-   // Не соблюдается локальность:
-   // обработка удалена в исходном коде от связанной проверки.
-   else
-   {
-       std::cout << "User not found." << std::endl;
-   }
+    // Условия перечислены с увеличением вложенности.
+    if (user != nullptr)
+    {
+        if (user->IsActive)
+        {
+            if (user->EmailConfirmed)
+            {
+                // Код с самим действием спрятан в середине функции.
+                std::cout << "Sending email to " << user->email << std::endl;
+            }
+            else
+            {
+                std::cout << "Email not confirmed." << std::endl;
+            }
+        }
+        else
+        {
+            std::cout << "User is not active." << std::endl;
+        }
+    }
+    // Не соблюдается локальность:
+    // обработка удалена в исходном коде от связанной проверки.
+    else
+    {
+        std::cout << "User not found." << std::endl;
+    }
 }
 ```
 
@@ -458,32 +458,32 @@ void sendWelcomeEmail(User* user)
 ```cpp
 void sendWelcomeEmail(User* user)
 {
-   // Можно блоком разграничить контракт 
-   // (необходимые условия для выполнения основного действия), 
-   // или вынести его в свою функцию.
-   {
-       // Соблюдена локальность: условия рядом с их обработкой.
-       if (user == nullptr)
-       {
-           std::cout << "User not found." << std::endl;
-           return;
-       }
+    // Можно блоком разграничить контракт 
+    // (необходимые условия для выполнения основного действия), 
+    // или вынести его в свою функцию.
+    {
+        // Соблюдена локальность: условия рядом с их обработкой.
+        if (user == nullptr)
+        {
+            std::cout << "User not found." << std::endl;
+            return;
+        }
    
-       if (!user->isActive)
-       {
-           std::cout << "User is not active." << std::endl;
-           return;
-       }
+        if (!user->isActive)
+        {
+            std::cout << "User is not active." << std::endl;
+            return;
+        }
    
-       if (!user->emailConfirmed)
-       {
-           std::cout << "Email not confirmed." << std::endl;
-           return;
-       }
-   }
+        if (!user->emailConfirmed)
+        {
+            std::cout << "Email not confirmed." << std::endl;
+            return;
+        }
+    }
 
-   // Основной код находится после всех проверок, а не в середине.
-   std::cout << "Sending email to " << user->email << std::endl;
+    // Основной код находится после всех проверок, а не в середине.
+    std::cout << "Sending email to " << user->email << std::endl;
 }
 ```
 </details>
@@ -493,29 +493,29 @@ void sendWelcomeEmail(User* user)
 int i = 0;
 while (true)
 {
-   if (i == 4)
-   {
-       std::cout << "ERROR: Should not happen" << std::endl;
-       break;
-   }
-   if (i == 3)
-   {
-       std::cout << "Exit" << std::endl;
-       break;
-   }
-   if (i == 0)
-   {
-       std::cout << "Increase by 2 on first iter" << std::endl;
-       i += 2;
-       continue;
-   }
-   if (i == 0)
-   {
-       std::cout << "Iteration continued? Or skipped?" << std::endl;
-   }
+    if (i == 4)
+    {
+        std::cout << "ERROR: Should not happen" << std::endl;
+        break;
+    }
+    if (i == 3)
+    {
+        std::cout << "Exit" << std::endl;
+        break;
+    }
+    if (i == 0)
+    {
+        std::cout << "Increase by 2 on first iter" << std::endl;
+        i += 2;
+        continue;
+    }
+    if (i == 0)
+    {
+        std::cout << "Iteration continued? Or skipped?" << std::endl;
+    }
 
-   std::cout << "Increase by 1 normally" << std::endl;
-   i++;
+    std::cout << "Increase by 1 normally" << std::endl;
+    i++;
 }
 ```
 
@@ -555,15 +555,15 @@ Exit
 ```cpp
 int F()
 {
-   while (true)
-   {
-       if (true)
-       {
-           return 0;
-       }
-       break;
-   }
-   return 1;
+    while (true)
+    {
+        if (true)
+        {
+            return 0;
+        }
+        break;
+    }
+    return 1;
 }
 ```
 
@@ -580,56 +580,56 @@ int F()
 
 struct Result
 {
-   bool isDenominatorZero;
-   // Should only be read if there is no error.
-   int result;
+    bool isDenominatorZero;
+    // Should only be read if there is no error.
+    int result;
 };
 
 Result ceilingDivide(int numerator, int denominator)
 {
-   if (denominator == 0)
-   {
-       return {
-           .isDenominatorZero = true,
-           .result = 0,
-       };
-   }
+    if (denominator == 0)
+    {
+        return {
+            .isDenominatorZero = true,
+            .result = 0,
+        };
+    }
 
-   int value = (numerator + denominator - 1) / denominator;
-   return {
-       .isDenominatorZero = false,
-       .result = value,
-   };
+    int value = (numerator + denominator - 1) / denominator;
+    return {
+        .isDenominatorZero = false,
+        .result = value,
+    };
 }
 
 int main()
 {
-   {
-       int totalStudents { 25 };
-       int studentsPerTable { 2 };
-       Result result { ceilingDivide(totalStudents, studentsPerTable) };
-       if (!result.isDenominatorZero)
-       {
-           int numTablesNeeded = result.result;
-           std::cout << "Number of tables needed is " << numTablesNeeded << std::endl;
-       }
-       else
-       {
-           std::cout << "Can't seat any students if no students are seated per table" << std::endl;
-           assert(studentsPerTable == 0);
-       }
-   }
-   {
-       Result result { ceilingDivide(30, 0) };
-       if (result.isDenominatorZero)
-       {
-           std::cout << "Could not divide" << std::endl;
-       }
-       else
-       {
-           std::cout << "The result is " << result.result << std::endl;
-       }
-   }
+    {
+        int totalStudents { 25 };
+        int studentsPerTable { 2 };
+        Result result { ceilingDivide(totalStudents, studentsPerTable) };
+        if (!result.isDenominatorZero)
+        {
+            int numTablesNeeded = result.result;
+            std::cout << "Number of tables needed is " << numTablesNeeded << std::endl;
+        }
+        else
+        {
+            std::cout << "Can't seat any students if no students are seated per table" << std::endl;
+            assert(studentsPerTable == 0);
+        }
+    }
+    {
+        Result result { ceilingDivide(30, 0) };
+        if (result.isDenominatorZero)
+        {
+            std::cout << "Could not divide" << std::endl;
+        }
+        else
+        {
+            std::cout << "The result is " << result.result << std::endl;
+        }
+    }
 }
 ```
 

@@ -707,8 +707,8 @@ struct A
 int main()
 {
     A a {
-       .nested = { .f = 1 },
-       .f = 2,
+        .nested = { .f = 1 },
+        .f = 2,
     };
 
     a.f = 3;

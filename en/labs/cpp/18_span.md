@@ -55,14 +55,14 @@ and to read them.
 
 void func(int* arr)
 {
-   std::cout << arr[0] << std::endl;
-   std::cout << arr[1] << std::endl;
+    std::cout << arr[0] << std::endl;
+    std::cout << arr[1] << std::endl;
 }
 
 int main()
 {
-   std::array<int, 2> arr{ 1, 2 };
-   func(arr.data());
+    std::array<int, 2> arr{ 1, 2 };
+    func(arr.data());
 }
 ```
 
@@ -86,14 +86,14 @@ It prints `1` and `2`.
 
 void func(int arr[])
 {
-   std::cout << arr[0] << std::endl;
-   std::cout << arr[1] << std::endl;
+    std::cout << arr[0] << std::endl;
+    std::cout << arr[1] << std::endl;
 }
 
 int main()
 {
-   std::array<int, 2> arr{ 1, 2 };
-   func(arr.data());
+    std::array<int, 2> arr{ 1, 2 };
+    func(arr.data());
 }
 ```
 
@@ -111,15 +111,15 @@ This example is equivalent to the previous one.
 
 void func(int arr[])
 {
-   std::cout << arr[0] << std::endl;
-   std::cout << arr[1] << std::endl;
-   std::cout << arr[2] << std::endl;
+    std::cout << arr[0] << std::endl;
+    std::cout << arr[1] << std::endl;
+    std::cout << arr[2] << std::endl;
 }
 
 int main()
 {
-   std::array<int, 2> arr{ 1, 2 };
-   func(arr.data());
+    std::array<int, 2> arr{ 1, 2 };
+    func(arr.data());
 }
 ```
 
@@ -151,17 +151,17 @@ This is covered in the following examples.
 
 void func(int arr[])
 {
-   std::cout << arr[0] << std::endl;
-   std::cout << arr[1] << std::endl;
-   std::cout << arr[2] << std::endl;
+    std::cout << arr[0] << std::endl;
+    std::cout << arr[1] << std::endl;
+    std::cout << arr[2] << std::endl;
 }
 
 int main()
 {
-   std::array<int, 3> arr1{ 0, 1, 2 };
-   std::array<int, 2> arr2{ 0, 1 };
-   func(arr1.data());
-   func(arr2.data());
+    std::array<int, 3> arr1{ 0, 1, 2 };
+    std::array<int, 2> arr2{ 0, 1 };
+    func(arr1.data());
+    func(arr2.data());
 }
 ```
 
@@ -184,16 +184,16 @@ for arrays of different lengths while being unable to know their lengths in adva
 
 void print(int* arr)
 {
-   for (size_t i = 0; i < 2; i++)
-   {
-       std::cout << arr[i] << std::endl;
-   }
+    for (size_t i = 0; i < 2; i++)
+    {
+        std::cout << arr[i] << std::endl;
+    }
 }
 
 int main()
 {
-   std::array<int, 2> arr{ 0, 1 };
-   print(arr.data());
+    std::array<int, 2> arr{ 0, 1 };
+    print(arr.data());
 }
 ```
 
@@ -251,16 +251,16 @@ constexpr size_t ARRAY_LENGTH = 2;
 
 void print(int* arr)
 {
-   for (size_t i = 0; i < ARRAY_LENGTH; i++)
-   {
-       std::cout << arr[i] << std::endl;
-   }
+    for (size_t i = 0; i < ARRAY_LENGTH; i++)
+    {
+        std::cout << arr[i] << std::endl;
+    }
 }
 
 int main()
 {
-   std::array<int, ARRAY_LENGTH> arr{ 0, 1 };
-   print(arr.data());
+    std::array<int, ARRAY_LENGTH> arr{ 0, 1 };
+    print(arr.data());
 }
 ```
 
@@ -281,8 +281,8 @@ For example, the following will not compile:
 
 int main()
 {
-   size_t len = 2;
-   std::array<int, len> arr{ 1, 2 };
+    size_t len = 2;
+    std::array<int, len> arr{ 1, 2 };
 }
 ```
 
@@ -292,8 +292,8 @@ But the following will:
 
 int main()
 {
-   constexpr size_t len = 2;
-   std::array<int, len> arr{ 1, 2 };
+    constexpr size_t len = 2;
+    std::array<int, len> arr{ 1, 2 };
 }
 ```
 
@@ -406,7 +406,7 @@ void print(int* arr, size_t length)
 {
     for (size_t i = 0; i < length; i++)
     {
-         std::cout << arr[i] << std::endl;
+        std::cout << arr[i] << std::endl;
     }
 }
 
@@ -444,10 +444,10 @@ print(arr.data(), 3);
 
 int main()
 {
-   int arr[3]{};
-   int (&arrRef)[3]{ arr };
-   arrRef[0] = 1;
-   std::cout << arr[0] << std::endl;
+    int arr[3]{};
+    int (&arrRef)[3]{ arr };
+    arrRef[0] = 1;
+    std::cout << arr[0] << std::endl;
 }
 ```
 
@@ -459,7 +459,7 @@ void print(int (&arr)[3])
 {
     for (size_t i = 0; i < 3; i++)
     {
-         std::cout << arr[i] << std::endl;
+        std::cout << arr[i] << std::endl;
     }
 }
 
@@ -479,7 +479,7 @@ void print(int (&arr)[len])
 {
     for (size_t i = 0; i < len; i++)
     {
-         std::cout << arr[i] << std::endl;
+        std::cout << arr[i] << std::endl;
     }
 }
 
@@ -565,10 +565,10 @@ int main()
 
 void print(std::array<int, 3>& arr)
 {
-   for (size_t i = 0; i < arr.size(); i++)
-   {
-       std::cout << arr[i] << std::endl;
-   }
+    for (size_t i = 0; i < arr.size(); i++)
+    {
+        std::cout << arr[i] << std::endl;
+    }
 }
 
 int main()
@@ -600,10 +600,10 @@ The drawback of this approach is that the function supports only arrays of lengt
 template<size_t len>
 void print(std::array<int, len>& arr)
 {
-   for (size_t i = 0; i < arr.size(); i++)
-   {
-       std::cout << arr[i] << std::endl;
-   }
+    for (size_t i = 0; i < arr.size(); i++)
+    {
+        std::cout << arr[i] << std::endl;
+    }
 }
 
 int main()
@@ -641,14 +641,14 @@ rather than as part of the type.
 
 int main()
 {
-   std::array<int, 6> arr{0, 1, 2, 3, 4, 5};
-   std::span<int> span{ arr };
+    std::array<int, 6> arr{0, 1, 2, 3, 4, 5};
+    std::span<int> span{ arr };
 
-   std::cout << "Item 1: " << span[1] << std::endl;
-   std::cout << "Item 4: " << span[4] << std::endl;
-   std::cout << "arr size in bytes: " << sizeof(arr) << std::endl;
-   std::cout << "span size in bytes: " << sizeof(span) << std::endl;
-   std::cout << "span length: " << span.size() << std::endl;
+    std::cout << "Item 1: " << span[1] << std::endl;
+    std::cout << "Item 4: " << span[4] << std::endl;
+    std::cout << "arr size in bytes: " << sizeof(arr) << std::endl;
+    std::cout << "span size in bytes: " << sizeof(span) << std::endl;
+    std::cout << "span length: " << span.size() << std::endl;
 }
 ```
 
@@ -692,13 +692,13 @@ In total, `sizeof(int*)` + `sizeof(size_t)` = 8 + 8 = 16.
 
 int main()
 {
-   std::array<int, 2> arr{1, 2};
-   std::span<int> span{ arr };
-   arr[0] = 3;
-   arr[1] = 4;
+    std::array<int, 2> arr{1, 2};
+    std::span<int> span{ arr };
+    arr[0] = 3;
+    arr[1] = 4;
 
-   std::cout << span[0] << std::endl;
-   std::cout << span[1] << std::endl;
+    std::cout << span[0] << std::endl;
+    std::cout << span[1] << std::endl;
 }
 ```
 
@@ -718,11 +718,11 @@ It prints `3` and `4`.
 
 int main()
 {
-   std::array<int, 2> arr{1, 2};
-   std::cout << arr[0] << std::endl;
-   std::cout << arr.at(0) << std::endl;
-   std::cout << arr[2] << std::endl;
-   std::cout << arr.at(2) << std::endl;
+    std::array<int, 2> arr{1, 2};
+    std::cout << arr[0] << std::endl;
+    std::cout << arr.at(0) << std::endl;
+    std::cout << arr[2] << std::endl;
+    std::cout << arr.at(2) << std::endl;
 }
 ```
 
@@ -764,20 +764,20 @@ its length is not greater than `2`.
 
 void print(std::span<int> s)
 {
-   for (size_t i = 0; i < s.size(); i++)
-   {
-       std::cout << s[i] << std::endl;
-   }
+    for (size_t i = 0; i < s.size(); i++)
+    {
+        std::cout << s[i] << std::endl;
+    }
 }
 
 int main()
 {
-   std::array<int, 3> arr{ 1, 2, 3 };
-   std::span<int> span{ arr };
-   print(span);
+    std::array<int, 3> arr{ 1, 2, 3 };
+    std::span<int> span{ arr };
+    print(span);
 
-   print({ arr });
-   print(arr);
+    print({ arr });
+    print(arr);
 }
 ```
 
@@ -801,11 +801,11 @@ In each case, `print` will loop over the elements of `arr` from `main` and print
 
 int main()
 {
-   std::array<int, 3> arr{ 1, 2, 3 };
-   for (int value : arr)
-   {
-       std::cout << value << std::endl;
-   }
+    std::array<int, 3> arr{ 1, 2, 3 };
+    for (int value : arr)
+    {
+        std::cout << value << std::endl;
+    }
 }
 ```
 
@@ -826,15 +826,15 @@ It works the same on a `std::span`, since a span also has a beginning and an end
 
 int main()
 {
-   std::array<int, 3> arr{ 1, 2, 3 };
-   for (int& value : arr)
-   {
-       value *= 2;
-   }
-   for (int value : arr)
-   {
-       std::cout << value << std::endl;
-   }
+    std::array<int, 3> arr{ 1, 2, 3 };
+    for (int& value : arr)
+    {
+        value *= 2;
+    }
+    for (int value : arr)
+    {
+        std::cout << value << std::endl;
+    }
 }
 ```
 
@@ -857,26 +857,26 @@ and the array would stay `1, 2, 3`.
 
 void print(std::span<int> s)
 {
-   for (size_t i = 0; i < s.size(); i++)
-   {
-       std::cout << s[i] << std::endl;
-   }
+    for (size_t i = 0; i < s.size(); i++)
+    {
+        std::cout << s[i] << std::endl;
+    }
 }
 
 int main()
 {
-   std::array<int, 4> arr{1, 2, 3, 4};
-   std::span<int> wholeSpan{ arr };
-   std::span<int> span123{ arr.data(), 3 };
-   std::span<int> span234{ arr.data() + 1, 3 };
+    std::array<int, 4> arr{1, 2, 3, 4};
+    std::span<int> wholeSpan{ arr };
+    std::span<int> span123{ arr.data(), 3 };
+    std::span<int> span234{ arr.data() + 1, 3 };
 
-   print(wholeSpan);
+    print(wholeSpan);
 
-   std::cout << std::endl;
-   print(span123);
+    std::cout << std::endl;
+    print(span123);
 
-   std::cout << std::endl;
-   print(span234);
+    std::cout << std::endl;
+    print(span234);
 }
 ```
 
@@ -929,26 +929,26 @@ store pointers to the first element of `arr`.
 
 void print(std::span<int> s)
 {
-   for (size_t i = 0; i < s.size(); i++)
-   {
-       std::cout << s[i] << std::endl;
-   }
+    for (size_t i = 0; i < s.size(); i++)
+    {
+        std::cout << s[i] << std::endl;
+    }
 }
 
 int main()
 {
-   std::array<int, 4> arr{1, 2, 3, 4};
-   std::span<int> wholeSpan{ arr };
-   std::span<int> span123{ wholeSpan.subspan(0, 3) };
-   std::span<int> span234{ wholeSpan.subspan(1, 3) };
+    std::array<int, 4> arr{1, 2, 3, 4};
+    std::span<int> wholeSpan{ arr };
+    std::span<int> span123{ wholeSpan.subspan(0, 3) };
+    std::span<int> span234{ wholeSpan.subspan(1, 3) };
 
-   print(wholeSpan);
+    print(wholeSpan);
 
-   std::cout << std::endl;
-   print(span123);
+    std::cout << std::endl;
+    print(span123);
 
-   std::cout << std::endl;
-   print(span234);
+    std::cout << std::endl;
+    print(span234);
 }
 ```
 
@@ -998,20 +998,20 @@ What will this print?
 
 void print(std::span<int> s)
 {
-   int lastIndex = static_cast<int>(s.size()) - 1;
-   for (int i { lastIndex }; i >= 0; i--)
-   {
-       size_t si = static_cast<size_t>(i);
-       assert(si < s.size());
+    int lastIndex = static_cast<int>(s.size()) - 1;
+    for (int i { lastIndex }; i >= 0; i--)
+    {
+        size_t si = static_cast<size_t>(i);
+        assert(si < s.size());
 
-       std::cout << s[si] << std::endl;
-   }
+        std::cout << s[si] << std::endl;
+    }
 }
 
 int main()
 {
-   std::array<int, 4> arr{1, 2, 3, 4};
-   print({ arr });
+    std::array<int, 4> arr{1, 2, 3, 4};
+    print({ arr });
 }
 ```
 
@@ -1036,18 +1036,18 @@ What will this print?
 
 void print(std::span<int> s)
 {
-   for (size_t i { s.size() - 1 }; i >= 0; i--)
-   {
-       assert(i < s.size());
+    for (size_t i { s.size() - 1 }; i >= 0; i--)
+    {
+        assert(i < s.size());
 
-       std::cout << s[i] << std::endl;
-   }
+        std::cout << s[i] << std::endl;
+    }
 }
 
 int main()
 {
-   std::array<int, 4> arr{1, 2, 3, 4};
-   print({ arr });
+    std::array<int, 4> arr{1, 2, 3, 4};
+    print({ arr });
 }
 ```
 
@@ -1065,21 +1065,21 @@ This can be avoided by checking manually:
 ```cpp
 void print(std::span<int> s)
 {
-   if (s.size() == 0)
-   {
-       return;
-   }
-   size_t i { s.size() - 1 };
-   while (true)
-   {
-       assert(i < s.size());
-       std::cout << s[i] << std::endl;
-       if (i == 0)
-       {
-           return;
-       }
-       i--;
-   }
+    if (s.size() == 0)
+    {
+        return;
+    }
+    size_t i { s.size() - 1 };
+    while (true)
+    {
+        assert(i < s.size());
+        std::cout << s[i] << std::endl;
+        if (i == 0)
+        {
+            return;
+        }
+        i--;
+    }
 }
 ```
 
@@ -1088,11 +1088,11 @@ Or treat the maximum value as an invalid index and compare it with `-1` converte
 ```cpp
 void print(std::span<int> s)
 {
-   for (size_t i { s.size() - 1 }; i != static_cast<size_t>(-1); i--)
-   {
-       assert(i < s.size());
-       std::cout << s[i] << std::endl;
-   }
+    for (size_t i { s.size() - 1 }; i != static_cast<size_t>(-1); i--)
+    {
+        assert(i < s.size());
+        std::cout << s[i] << std::endl;
+    }
 }
 ```
 </details>
@@ -1105,16 +1105,16 @@ void print(std::span<int> s)
 
 void print(int* start, int* end)
 {
-   for (int* current{start}; current <= end; current++)
-   {
-       std::cout << *current << std::endl;
-   }
+    for (int* current{start}; current <= end; current++)
+    {
+        std::cout << *current << std::endl;
+    }
 }
 
 int main()
 {
-   std::array<int, 4> arr{1, 2, 3, 4};
-   print(arr.data(), &arr[arr.size() - 1]);
+    std::array<int, 4> arr{1, 2, 3, 4};
+    print(arr.data(), &arr[arr.size() - 1]);
 }
 ```
 
@@ -1134,17 +1134,17 @@ but instead uses the addresses of the first and last elements (inclusive bounds)
 
 void print(int* start, int* pastEnd)
 {
-   for (int* current{start}; current != pastEnd; current++)
-   {
-       std::cout << *current << std::endl;
-   }
+    for (int* current{start}; current != pastEnd; current++)
+    {
+        std::cout << *current << std::endl;
+    }
 }
 
 int main()
 {
-   std::array<int, 4> arr{1, 2, 3, 4};
-   print(arr.data(), arr.data() + arr.size());
-   print(arr.begin(), arr.end());
+    std::array<int, 4> arr{1, 2, 3, 4};
+    print(arr.data(), arr.data() + arr.size());
+    print(arr.begin(), arr.end());
 }
 ```
 

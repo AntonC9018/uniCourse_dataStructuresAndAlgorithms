@@ -122,15 +122,15 @@ The code will print 1 and then -1.
 
 int main()
 {
-   std::array<int, 2> arr{};
-   int* a = &arr[0];
-   int* b = &arr[1];
-   uintptr_t a1 = reinterpret_cast<uintptr_t>(a);
-   uintptr_t b1 = reinterpret_cast<uintptr_t>(b);
-   ptrdiff_t x = static_cast<ptrdiff_t>(b1 - a1);
+    std::array<int, 2> arr{};
+    int* a = &arr[0];
+    int* b = &arr[1];
+    uintptr_t a1 = reinterpret_cast<uintptr_t>(a);
+    uintptr_t b1 = reinterpret_cast<uintptr_t>(b);
+    ptrdiff_t x = static_cast<ptrdiff_t>(b1 - a1);
 
-   std::cout << x;
-   std::cout << std::endl;
+    std::cout << x;
+    std::cout << std::endl;
 }
 ```
 
