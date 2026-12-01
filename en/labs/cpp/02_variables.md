@@ -256,6 +256,52 @@ When printing, `b` and `c` are also expressions: reading them produces the store
 It prints `5` and `11`.
 </details>
 
+### 7. A definition inside an expression
+```cpp
+int a = (int b = 5);
+```
+
+<details>
+<summary>Answer</summary>
+
+It does not compile.
+
+An assignment (`b = 5`) is an expression, so `int c = (a = 7);` works.
+A variable definition (`int b = 5`) is not an expression: it has no value,
+so it cannot be written on the right-hand side of an initialization.
+
+To get both variables, define them one after the other:
+```cpp
+int b = 5;
+int a = b;
+```
+</details>
+
+### 7. Printing without `std::endl`
+```cpp
+int a = 5;
+int b = 6;
+std::cout << a;
+std::cout << b;
+```
+
+<details>
+<summary>Answer</summary>
+
+It prints `56`.
+
+Nothing is printed between the numbers unless the program prints it,
+so `5` and `6` stick together and read as fifty-six.
+To tell them apart, print something between them: a line break or a space.
+```cpp
+std::cout << a << std::endl;
+std::cout << b << std::endl;
+```
+```cpp
+std::cout << a << ' ' << b;
+```
+</details>
+
 ### 7. String value
 ```cpp
 int a = "abc";
