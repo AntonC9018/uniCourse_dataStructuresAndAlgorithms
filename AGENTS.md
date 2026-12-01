@@ -52,3 +52,11 @@ Read each candidate in the lesson, then tag the chosen ones with
 Add `--types` to both commands when the example teaches types:
 a conversion, a narrowing or widening cast, or a line that fails because the types don't match.
 Typed tags read `<!-- <visualization types> -->`; keep untyped ones where types are not the point.
+
+Use `--bits` instead when the example is about how integers are stored in bytes and bits,
+and `--punning` when it reads or writes through a pointer to another type or reads uninitialized memory.
+A `<!-- <visualization template="layout"> -->` tag, placed by hand inside an answer block,
+shows a struct's fields, padding and alignment.
+
+CI traces every tag, and a tag that cannot be traced fails the build,
+so run maintenance after tagging to check them.

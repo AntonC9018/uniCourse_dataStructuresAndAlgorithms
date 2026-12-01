@@ -1,6 +1,6 @@
 ---
 name: incremental-labs
-description: Maintain labs and add new examples to labs.
+description: Write labs and add new examples to them.
 ---
 
 # Incremental labs
@@ -65,3 +65,6 @@ Verify runnable examples with a standard C++ compiler and compare their output
 with the answers. Use strict standard conformance when teaching compile-time
 array sizes: compiler extensions must not make invalid examples appear valid.
 Check that intentionally invalid examples fail for the stated reason.
+
+Consider an execution trace for each new example,
+following "When adding execution traces" in `AGENTS.md`.
