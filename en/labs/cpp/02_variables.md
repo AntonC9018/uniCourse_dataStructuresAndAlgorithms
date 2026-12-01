@@ -277,7 +277,7 @@ int a = b;
 ```
 </details>
 
-### 7. Printing without `std::endl`
+### 8. Printing without `std::endl`
 ```cpp
 int a = 5;
 int b = 6;
@@ -302,7 +302,7 @@ std::cout << a << ' ' << b;
 ```
 </details>
 
-### 7. String value
+### 9. String value
 ```cpp
 int a = "abc";
 ```
@@ -315,7 +315,7 @@ The compiler reports a type incompatibility error.
 You cannot write the string literal `"abc"` to a cell that stores an `int`.
 </details>
 
-### 8. Reversing the output statement
+### 10. Reversing the output statement
 
 ```cpp
 "ggg" >> std::cout;
@@ -329,7 +329,7 @@ The output stream goes on the left, and output uses `<<`: `std::cout << "ggg";`.
 Changing both the operand order and the operator does not produce an equivalent expression.
 </details>
 
-### 9. Uniform initialization
+### 11. Uniform initialization
 ```cpp
 int a{5};
 ```
@@ -358,7 +358,7 @@ int a{ 5.6 };
 ```
 </details>
 
-### 10. Empty initialization
+### 12. Empty initialization
 ```cpp
 int a{};
 std::cout << a << std::endl;
@@ -369,7 +369,7 @@ std::cout << a << std::endl;
 
 <!-- <visualization> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/variables/#10-empty-initialization)
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/variables/#12-empty-initialization)
 
 <!-- </visualization> -->
 
@@ -386,7 +386,7 @@ This is different from `int a;`, which leaves `a` uninitialized with garbage dat
 Unlike an uninitialized variable, reading from `a` here is allowed.
 </details>
 
-### 11. Assigning empty braces
+### 13. Assigning empty braces
 
 ```cpp
 int a{ 7 };
@@ -399,7 +399,7 @@ std::cout << a << std::endl;
 
 <!-- <visualization> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/variables/#11-assigning-empty-braces)
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/variables/#13-assigning-empty-braces)
 
 <!-- </visualization> -->
 
@@ -412,7 +412,7 @@ It prints `0`.
 `a = {}` assigns a value-initialized `int`, which is zero; it does not leave `a` uninitialized.
 </details>
 
-### 12. An `int{}` expression
+### 14. An `int{}` expression
 
 ```cpp
 int a{ 7 };
@@ -427,7 +427,7 @@ std::cout << b << std::endl;
 
 <!-- <visualization> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/variables/#12-an-int-expression)
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/variables/#14-an-int-expression)
 
 <!-- </visualization> -->
 
@@ -441,7 +441,7 @@ It prints `0` twice.
 The same expression can be used in an assignment or an initialization.
 </details>
 
-### 13. The `sizeof` operator
+### 15. The `sizeof` operator
 ```cpp
 std::cout << sizeof(int) << std::endl;
 std::cout << sizeof(uint8_t) << std::endl;
@@ -467,7 +467,7 @@ because types are known only at compile time and do not survive to run time.
 
 </details>
 
-### 14. `auto`
+### 16. `auto`
 
 What type will `a` have in this example?
 ```cpp
@@ -490,7 +490,7 @@ a = "abc"; // error: `a` is `int`, it cannot become a string later
 ```
 </details>
 
-### 15. `auto` without initialization
+### 17. `auto` without initialization
 ```cpp
 auto a;
 a = 5;
@@ -505,7 +505,7 @@ Assigning `5` on the next line does not fix it —
 the type must be fixed at the definition and cannot be inferred retroactively from a later assignment.
 </details>
 
-### 16. `auto` with uniform initialization
+### 18. `auto` with uniform initialization
 
 ```cpp
 auto a{ 5 };
@@ -518,7 +518,7 @@ auto a{ 5 };
 The braces contain one initializer expression, just as in `auto a = 5;`.
 </details>
 
-### 17. `auto` from another variable
+### 19. `auto` from another variable
 ```cpp
 int a{ 5 };
 auto b{ a + 5 };
@@ -532,7 +532,7 @@ auto b{ a + 5 };
 The same holds for any expression: `auto c{ a };` would also give `c` the type `int`.
 </details>
 
-### 18. Swapping variables
+### 20. Swapping variables
 ```cpp
 int a { 1 };
 int b { 2 };
@@ -547,7 +547,7 @@ std::cout << b << std::endl;
 
 <!-- <visualization> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/variables/#18-swapping-variables)
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/variables/#20-swapping-variables)
 
 <!-- </visualization> -->
 
