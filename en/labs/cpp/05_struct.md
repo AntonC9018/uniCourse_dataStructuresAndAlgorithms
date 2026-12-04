@@ -148,7 +148,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/struct/#3-assigning-a-structure-to-an-int)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -563,7 +563,7 @@ A* a{ &value };
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/struct/#13-dispute-a-claim-about-the-pointer-address)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -643,7 +643,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/struct/#15-address-of-a-structure-type)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -679,7 +679,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/struct/#16-address-of-a-type-field)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 

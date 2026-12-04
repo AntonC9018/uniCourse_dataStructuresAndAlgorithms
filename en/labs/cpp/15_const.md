@@ -48,7 +48,7 @@ std::cout << a << std::endl;
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#1-reassigning-a-const-variable)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -102,7 +102,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#3-a-const-structure-object)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -157,7 +157,7 @@ std::cout << r << std::endl;
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#5-writing-through-a-const-reference)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -233,7 +233,7 @@ other = 6;
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#8-a-non-const-reference-from-a-const-reference)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -278,7 +278,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#9-structure-fields-through-a-const-reference)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -313,7 +313,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#10-a-const-value-parameter)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -469,7 +469,7 @@ std::cout << *p << std::endl;
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#14-a-pointer-to-const)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -537,7 +537,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#16-accessing-structure-fields-through-a-pointer-to-const)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -602,7 +602,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#18-copying-an-address-does-not-copy-the-object)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -714,7 +714,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#21-returning-a-non-const-pointer-to-a-field)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -791,7 +791,7 @@ std::cout << arr[0] << std::endl;
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#1-a-const-stdarray)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -835,7 +835,7 @@ int* p = arr.data();
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#3-data-from-a-const-c-array)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -916,7 +916,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#6-const-does-not-always-mean-known-at-compile-time)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -953,7 +953,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#7-a-const-structure-and-an-array-size)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 

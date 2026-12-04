@@ -150,7 +150,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/struct/#3-присвоение-структуры-к-int)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 
@@ -567,7 +567,7 @@ A* a{ &value };
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/struct/#13-оспорьте-утверждение-об-адресе-указателя)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 
@@ -647,7 +647,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/struct/#15-адрес-типа-структуры)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 
@@ -683,7 +683,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/struct/#16-адрес-поля-типа)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 

@@ -113,7 +113,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#3-assigning-to-a-variable-in-another-function)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -144,7 +144,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#4-assigning-to-mains-variable-inside-another-function)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 

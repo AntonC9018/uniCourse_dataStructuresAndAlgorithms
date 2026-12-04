@@ -37,7 +37,7 @@ What will happen when this code is run? Why?
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#1-assigning-to-a-numeric-literal)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -59,7 +59,7 @@ int* a = &5;
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#2-taking-the-address-of-a-number)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -83,7 +83,7 @@ int* a = &(5 + 6);
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#3-taking-the-address-of-an-expression)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -106,7 +106,7 @@ int& a = 5;
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#4-reference-from-a-number)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -250,7 +250,7 @@ std::cout << b << std::endl;
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#9-reference-from-an-expression)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -448,7 +448,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#15-a-reference-cannot-hold-null)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -474,7 +474,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#16-taking-the-address-of-nullptr)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 

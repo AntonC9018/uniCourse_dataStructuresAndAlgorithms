@@ -37,7 +37,7 @@ slug: ru/cpp/labs/reference
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#1-присваивание-числа-к-числу)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 
@@ -59,7 +59,7 @@ int* a = &5;
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#2-адрес-числа)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 
@@ -83,7 +83,7 @@ int* a = &(5 + 6);
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#3-адрес-выражения)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 
@@ -106,7 +106,7 @@ int& a = 5;
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#4-ссылка-из-числа)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 
@@ -252,7 +252,7 @@ std::cout << b << std::endl;
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#9-ссылка-из-выражения)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 
@@ -450,7 +450,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#15-ссылка-не-может-хранить-null)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 
@@ -476,7 +476,7 @@ int main()
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#16-взятие-адреса-у-nullptr)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 

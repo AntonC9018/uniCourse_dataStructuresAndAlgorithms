@@ -170,7 +170,7 @@ std::cout << std::endl;
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/pointer/#4-число-как-адрес)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 

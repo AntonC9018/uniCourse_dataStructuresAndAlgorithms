@@ -131,7 +131,7 @@ std::cout << a << std::endl;
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/variables/#3-определение-переменной-с-тем-же-именем)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 
@@ -280,7 +280,7 @@ int a = (int b = 5);
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/variables/#7-определение-внутри-выражения)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 
@@ -337,7 +337,7 @@ int a = "abc";
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/variables/#9-строковое-значение)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 
@@ -362,7 +362,7 @@ int a = "abc";
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/variables/#10-обратная-запись-инструкции-вывода)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 
@@ -549,7 +549,7 @@ a = 5;
 
 <!-- <visualization decoy> -->
 
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/variables/#17-auto-без-инициализации)
+Этот пример не компилируется, поэтому трассировки выполнения нет.
 
 <!-- </visualization> -->
 

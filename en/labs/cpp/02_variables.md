@@ -129,7 +129,7 @@ std::cout << a << std::endl;
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/variables/#3-defining-a-variable-with-the-same-name)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -277,7 +277,7 @@ int a = (int b = 5);
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/variables/#7-a-definition-inside-an-expression)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -334,7 +334,7 @@ int a = "abc";
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/variables/#9-string-value)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -359,7 +359,7 @@ You cannot write the string literal `"abc"` to a cell that stores an `int`.
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/variables/#10-reversing-the-output-statement)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
@@ -545,7 +545,7 @@ a = 5;
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/variables/#17-auto-without-initialization)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 

@@ -170,7 +170,7 @@ std::cout << std::endl;
 
 <!-- <visualization decoy> -->
 
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/pointer/#4-a-number-as-an-address)
+This example does not compile, so there is no execution trace.
 
 <!-- </visualization> -->
 
