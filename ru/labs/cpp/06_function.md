@@ -777,6 +777,17 @@ int main()
 ```
 
 <details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#19-продвинутый-уровень-данных-в-неинициализированных-переменных)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Если не давать флаги `-Wall` и `-Werror` при компиляции, это скомпилируется.

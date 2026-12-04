@@ -776,6 +776,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#19-advanced-level-data-in-uninitialized-variables)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 If you do not pass the `-Wall` and `-Werror` flags when compiling, this will compile.
