@@ -536,6 +536,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/span/#13-изменение-элементов-c-массива-переданного-параметром-1)
+
 <!-- </visualization> -->
 
 </details>
@@ -568,6 +570,8 @@ int main()
 <summary>Выполнение по шагам</summary>
 
 <!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/span/#14-изменение-элементов-c-массива-переданного-параметром-2)
 
 <!-- </visualization> -->
 

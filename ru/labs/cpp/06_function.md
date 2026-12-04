@@ -42,6 +42,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#1-две-разные-переменные)
+
 <!-- </visualization> -->
 
 </details>
@@ -77,6 +79,8 @@ int main()
 <summary>Выполнение по шагам</summary>
 
 <!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#2-две-переменные-с-тем-же-именем)
 
 <!-- </visualization> -->
 
@@ -149,6 +153,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#5-перезапись-переданной-переменной)
+
 <!-- </visualization> -->
 
 </details>
@@ -183,6 +189,8 @@ int main()
 <summary>Выполнение по шагам</summary>
 
 <!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#6-перезапись-переданной-переменной-с-тем-же-именем)
 
 <!-- </visualization> -->
 
@@ -224,6 +232,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#7-передача-структуры)
+
 <!-- </visualization> -->
 
 </details>
@@ -260,6 +270,8 @@ int main()
 <summary>Выполнение по шагам</summary>
 
 <!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#8-передача-адреса)
 
 <!-- </visualization> -->
 
@@ -307,6 +319,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#9-передача-адреса-структуры)
+
 <!-- </visualization> -->
 
 </details>
@@ -339,6 +353,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#10-два-параметра-1)
+
 <!-- </visualization> -->
 
 </details>
@@ -369,6 +385,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#11-два-параметра-2)
+
 <!-- </visualization> -->
 
 </details>
@@ -396,6 +414,8 @@ int main()
 <summary>Выполнение по шагам</summary>
 
 <!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#12-передача-вызова-функции-параметром)
 
 <!-- </visualization> -->
 
@@ -454,6 +474,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#14-копирование-аргументов)
+
 <!-- </visualization> -->
 
 </details>
@@ -492,6 +514,8 @@ int main()
 <summary>Выполнение по шагам</summary>
 
 <!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#15-передача-параметра-его-смена-после-вызова)
 
 <!-- </visualization> -->
 
@@ -638,6 +662,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#17-реальный-пример-вектор)
+
 <!-- </visualization> -->
 
 </details>
@@ -711,6 +737,8 @@ int main()
 <summary>Выполнение по шагам</summary>
 
 <!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#18-приготовление-рыбы-изменение-входных-данных-и-возврат-значения)
 
 <!-- </visualization> -->
 

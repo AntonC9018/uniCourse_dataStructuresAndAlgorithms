@@ -637,6 +637,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#23-пример-использования-ссылок-1)
+
 <!-- </visualization> -->
 
 </details>
@@ -675,6 +677,8 @@ int main()
 <summary>Выполнение по шагам</summary>
 
 <!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#24-пример-использования-ссылок-2)
 
 <!-- </visualization> -->
 

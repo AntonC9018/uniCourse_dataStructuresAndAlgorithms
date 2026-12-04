@@ -284,6 +284,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#11-a-const-argument-and-a-non-const-parameter)
+
 <!-- </visualization> -->
 
 </details>
@@ -323,6 +325,8 @@ int main()
 <summary>Execution trace</summary>
 
 <!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#12-passing-a-const-structure-by-value)
 
 <!-- </visualization> -->
 
@@ -365,6 +369,8 @@ int main()
 <summary>Execution trace</summary>
 
 <!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#13-a-const-reference-parameter)
 
 <!-- </visualization> -->
 
@@ -642,6 +648,8 @@ int main()
 <summary>Execution trace</summary>
 
 <!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#22-returning-a-pointer-stored-in-a-field)
 
 <!-- </visualization> -->
 

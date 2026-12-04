@@ -634,6 +634,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#23-example-of-using-references-1)
+
 <!-- </visualization> -->
 
 </details>
@@ -673,6 +675,8 @@ int main()
 <summary>Execution trace</summary>
 
 <!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#24-example-of-using-references-2)
 
 <!-- </visualization> -->
 

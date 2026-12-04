@@ -533,6 +533,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/span/#13-changing-elements-of-a-c-array-passed-as-a-parameter-1)
+
 <!-- </visualization> -->
 
 </details>
@@ -565,6 +567,8 @@ int main()
 <summary>Execution trace</summary>
 
 <!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/span/#14-changing-elements-of-a-c-array-passed-as-a-parameter-2)
 
 <!-- </visualization> -->
 

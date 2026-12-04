@@ -284,6 +284,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#11-константный-аргумент-и-неконстантный-параметр)
+
 <!-- </visualization> -->
 
 </details>
@@ -323,6 +325,8 @@ int main()
 <summary>Выполнение по шагам</summary>
 
 <!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#12-передача-константной-структуры-по-значению)
 
 <!-- </visualization> -->
 
@@ -365,6 +369,8 @@ int main()
 <summary>Выполнение по шагам</summary>
 
 <!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#13-параметр--константная-ссылка)
 
 <!-- </visualization> -->
 
@@ -642,6 +648,8 @@ int main()
 <summary>Выполнение по шагам</summary>
 
 <!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#22-возврат-указателя-хранящегося-в-поле)
 
 <!-- </visualization> -->
 

@@ -42,6 +42,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#1-two-different-variables)
+
 <!-- </visualization> -->
 
 </details>
@@ -77,6 +79,8 @@ int main()
 <summary>Execution trace</summary>
 
 <!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#2-two-variables-with-the-same-name)
 
 <!-- </visualization> -->
 
@@ -149,6 +153,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#5-assigning-to-a-passed-variable)
+
 <!-- </visualization> -->
 
 </details>
@@ -183,6 +189,8 @@ int main()
 <summary>Execution trace</summary>
 
 <!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#6-assigning-to-a-passed-variable-with-the-same-name)
 
 <!-- </visualization> -->
 
@@ -224,6 +232,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#7-passing-a-structure)
+
 <!-- </visualization> -->
 
 </details>
@@ -260,6 +270,8 @@ int main()
 <summary>Execution trace</summary>
 
 <!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#8-passing-an-address)
 
 <!-- </visualization> -->
 
@@ -307,6 +319,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#9-passing-the-address-of-a-structure)
+
 <!-- </visualization> -->
 
 </details>
@@ -339,6 +353,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#10-two-parameters-1)
+
 <!-- </visualization> -->
 
 </details>
@@ -369,6 +385,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#11-two-parameters-2)
+
 <!-- </visualization> -->
 
 </details>
@@ -396,6 +414,8 @@ int main()
 <summary>Execution trace</summary>
 
 <!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#12-passing-a-function-call-as-a-parameter)
 
 <!-- </visualization> -->
 
@@ -454,6 +474,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#14-copying-arguments)
+
 <!-- </visualization> -->
 
 </details>
@@ -492,6 +514,8 @@ int main()
 <summary>Execution trace</summary>
 
 <!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#15-passing-a-parameter-then-changing-it-after-the-call)
 
 <!-- </visualization> -->
 
@@ -638,6 +662,8 @@ int main()
 
 <!-- <visualization> -->
 
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#17-a-real-example-vector)
+
 <!-- </visualization> -->
 
 </details>
@@ -710,6 +736,8 @@ int main()
 <summary>Execution trace</summary>
 
 <!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#18-cooking-fish-changed-input-and-returned-value)
 
 <!-- </visualization> -->
 
