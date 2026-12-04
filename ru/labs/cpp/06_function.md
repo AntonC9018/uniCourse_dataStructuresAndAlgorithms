@@ -109,6 +109,17 @@ int main()
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#3-перезапись-переменной-в-другой-функции)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ:</summary>
 
 Данный код иллюстрирует тот факт, что переменная `b` перестает существовать.
@@ -127,6 +138,17 @@ int main()
     func();
 }
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/function/#4-перезапись-переменной-из-main-в-другой-функции)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ:</summary>

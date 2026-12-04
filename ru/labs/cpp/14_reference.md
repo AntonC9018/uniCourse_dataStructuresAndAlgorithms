@@ -33,6 +33,17 @@ slug: ru/cpp/labs/reference
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#1-присваивание-числа-к-числу)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 `5` это rvalue, ему нельзя присваивать значение, потому что оно не является объектом (lvalue).
@@ -42,6 +53,17 @@ slug: ru/cpp/labs/reference
 ```cpp
 int* a = &5;
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#2-адрес-числа)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -57,6 +79,17 @@ int* a = &(5 + 6);
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#3-адрес-выражения)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Аналогичная ситуация, `(5 + 6)` это rvalue.
@@ -67,6 +100,17 @@ int* a = &(5 + 6);
 ```cpp
 int& a = 5;
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#4-ссылка-из-числа)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -202,6 +246,17 @@ int& b = a + 7;
 std::cout << a << std::endl;
 std::cout << b << std::endl;
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#9-ссылка-из-выражения)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -391,6 +446,17 @@ int main()
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#15-ссылка-не-может-хранить-null)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Это не скомпилируется: ссылка обязана быть привязана к настоящей переменной типа `int`,
@@ -404,6 +470,17 @@ int main()
     int& x{ &nullptr };
 }
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#16-взятие-адреса-у-nullptr)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>

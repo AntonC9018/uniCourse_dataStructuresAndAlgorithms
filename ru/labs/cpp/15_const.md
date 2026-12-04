@@ -44,6 +44,17 @@ std::cout << a << std::endl;
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#1-перезапись-константной-переменной)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Программа не скомпилируется: `a = 6` пытается изменить константный объект.
@@ -85,6 +96,17 @@ int main()
     std::cout << a.x << std::endl;
 }
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#3-константный-объект-структуры)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -129,6 +151,17 @@ const int& r = a;
 r = 6;
 std::cout << r << std::endl;
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#5-запись-через-константную-ссылку)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -196,6 +229,17 @@ other = 6;
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#8-попытка-создать-неконстантную-ссылку-через-константную)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Программа не скомпилируется на строке `int& other = r`.
@@ -230,6 +274,17 @@ int main()
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#9-поля-структуры-через-константную-ссылку)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Программа не скомпилируется: `r.x = 3` пытается изменить целочисленное поле через константную ссылку.
@@ -252,6 +307,17 @@ int main()
     func(a);
 }
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#10-константный-параметр-по-значению)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -399,6 +465,17 @@ std::cout << *p << std::endl;
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#14-указатель-на-константный-объект)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Программа не скомпилируется: `*p = 6` пытается записать значение через указатель на константный объект.
@@ -456,6 +533,17 @@ int main()
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#16-доступ-к-полям-структуры-через-указатель-на-константный-объект)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Программа не скомпилируется: `p->x = 3` пытается изменить объект через `const Position*`.
@@ -508,6 +596,17 @@ int main()
     q->x = 3;
 }
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#18-копирование-адреса-не-копирует-объект)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -611,6 +710,17 @@ int main()
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#21-возврат-неконстантного-указателя-на-поле)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Программа не скомпилируется на строке `return &a.x`.
@@ -677,6 +787,17 @@ std::cout << arr[0] << std::endl;
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#1-константный-stdarray)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Программа не скомпилируется: элементы `arr` — константные числа.
@@ -708,6 +829,17 @@ std::cout << other[0] << std::endl;
 const std::array<int, 2> arr{ 1, 2 };
 int* p = arr.data();
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#3-data-у-константного-c-массива)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -780,6 +912,17 @@ int main()
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#6-константное-значение-не-всегда-известно-во-время-компиляции)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 В стандартном C++ программа не скомпилируется на строке `std::array<int, size> arr{}`.
@@ -803,6 +946,17 @@ int main()
     std::cout << arr[2] << std::endl;
 }
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#7-структура-с-const-и-размер-массива)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>

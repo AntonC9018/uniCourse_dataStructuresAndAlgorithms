@@ -166,6 +166,17 @@ std::cout << std::endl;
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/pointer/#4-a-number-as-an-address)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 No. An address cannot be set directly like this; it must be obtained using

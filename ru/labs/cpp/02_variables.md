@@ -127,6 +127,17 @@ std::cout << a << std::endl;
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/variables/#3-определение-переменной-с-тем-же-именем)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Правильный ответ:</summary>
 
 Переопределять переменные с тем же именем нельзя.
@@ -265,6 +276,17 @@ int a = (int b = 5);
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/variables/#7-определение-внутри-выражения)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Не скомпилируется.
@@ -311,6 +333,17 @@ int a = "abc";
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/variables/#9-строковое-значение)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Правильный ответ:</summary>
 
 Ошибка несовместимости типов при компипляции. 
@@ -323,6 +356,17 @@ int a = "abc";
 ```cpp
 "ggg" >> std::cout;
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/variables/#10-обратная-запись-инструкции-вывода)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -499,6 +543,17 @@ a = "abc"; // ошибка: `a` — это `int`, позже он не може�
 auto a;
 a = 5;
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/variables/#17-auto-без-инициализации)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>

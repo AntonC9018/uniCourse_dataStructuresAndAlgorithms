@@ -33,6 +33,17 @@ What will happen when this code is run? Why?
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#1-assigning-to-a-numeric-literal)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 `5` is an rvalue, so it cannot appear on the left-hand side of an assignment.
@@ -42,6 +53,17 @@ What will happen when this code is run? Why?
 ```cpp
 int* a = &5;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#2-taking-the-address-of-a-number)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -57,6 +79,17 @@ int* a = &(5 + 6);
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#3-taking-the-address-of-an-expression)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 The situation is similar: `(5 + 6)` is an rvalue.
@@ -67,6 +100,17 @@ It is impossible to take the address of an rvalue.
 ```cpp
 int& a = 5;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#4-reference-from-a-number)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -200,6 +244,17 @@ int& b = a + 7;
 std::cout << a << std::endl;
 std::cout << b << std::endl;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#9-reference-from-an-expression)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -389,6 +444,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#15-a-reference-cannot-hold-null)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 This will not compile: a reference must be bound to a real variable of type `int`,
@@ -402,6 +468,17 @@ int main()
     int& x{ &nullptr };
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#16-taking-the-address-of-nullptr)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>

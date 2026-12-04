@@ -166,6 +166,17 @@ std::cout << std::endl;
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/pointer/#4-число-как-адрес)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ:</summary>
 
 Нет. Адрес невозможно задать так напрямую, его необходимо получать используя

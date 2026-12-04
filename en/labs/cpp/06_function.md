@@ -109,6 +109,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#3-assigning-to-a-variable-in-another-function)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 This code illustrates that the variable `b` ceases to exist after `func` returns.
@@ -127,6 +138,17 @@ int main()
     func();
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#4-assigning-to-mains-variable-inside-another-function)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer:</summary>

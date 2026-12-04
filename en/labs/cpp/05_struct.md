@@ -144,6 +144,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/struct/#3-assigning-a-structure-to-an-int)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 It will not compile because the expression `A{ 1, 2 }` has type `A`, while `a` has type `int`.
@@ -548,6 +559,17 @@ A* a{ &value };
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/struct/#13-dispute-a-claim-about-the-pointer-address)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 It does not compile.
@@ -617,6 +639,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/struct/#15-address-of-a-structure-type)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 This is not allowed because structure `A` itself stores no data.
@@ -640,6 +673,17 @@ int main()
     std::cout << *fp << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/struct/#16-address-of-a-type-field)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer:</summary>

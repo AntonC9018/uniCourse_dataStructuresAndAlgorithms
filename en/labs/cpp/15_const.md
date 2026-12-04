@@ -44,6 +44,17 @@ std::cout << a << std::endl;
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#1-reassigning-a-const-variable)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 The program will not compile: `a = 6` tries to change a const object.
@@ -85,6 +96,17 @@ int main()
     std::cout << a.x << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#3-a-const-structure-object)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -129,6 +151,17 @@ const int& r = a;
 r = 6;
 std::cout << r << std::endl;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#5-writing-through-a-const-reference)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -196,6 +229,17 @@ other = 6;
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#8-a-non-const-reference-from-a-const-reference)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 The program will not compile at `int& other = r`.
@@ -230,6 +274,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#9-structure-fields-through-a-const-reference)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 The program will not compile: `r.x = 3` tries to change an integer field through a const reference.
@@ -252,6 +307,17 @@ int main()
     func(a);
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#10-a-const-value-parameter)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -399,6 +465,17 @@ std::cout << *p << std::endl;
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#14-a-pointer-to-const)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 The program will not compile: `*p = 6` tries to write through a pointer to const.
@@ -456,6 +533,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#16-accessing-structure-fields-through-a-pointer-to-const)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 The program will not compile: `p->x = 3` attempts to change the object through `const Position*`.
@@ -508,6 +596,17 @@ int main()
     q->x = 3;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#18-copying-an-address-does-not-copy-the-object)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -611,6 +710,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#21-returning-a-non-const-pointer-to-a-field)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 The program will not compile at `return &a.x`.
@@ -677,6 +787,17 @@ std::cout << arr[0] << std::endl;
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#1-a-const-stdarray)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 The program will not compile: the elements of `arr` are const integers.
@@ -708,6 +829,17 @@ Just as when copying a const structure, the copy can be changed independently of
 const std::array<int, 2> arr{ 1, 2 };
 int* p = arr.data();
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#3-data-from-a-const-c-array)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -780,6 +912,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#6-const-does-not-always-mean-known-at-compile-time)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 In standard C++, the program will not compile at `std::array<int, size> arr{}`.
@@ -804,6 +947,17 @@ int main()
     std::cout << arr[2] << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#7-a-const-structure-and-an-array-size)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
