@@ -38,6 +38,15 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 One variable, `a`, is created in `main`; it has the value 5.
@@ -63,6 +72,15 @@ int main()
     func();
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer:</summary>
@@ -127,6 +145,15 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 When the function is called, a local variable is allocated for each of its parameters.
@@ -151,6 +178,15 @@ int main()
     func(a);
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer:</summary>
@@ -184,6 +220,15 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 Here, `A` is the parameter type.
@@ -210,6 +255,15 @@ int main()
     std::cout << a << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer:</summary>
@@ -249,6 +303,15 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 The situation is similar to the one above.
@@ -272,6 +335,15 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 Although `func` returns a result, it is not saved anywhere.
@@ -293,6 +365,15 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 Both `b` and `s` will be 7.
@@ -310,6 +391,15 @@ int main()
     int s = func(func(1, func(2, b)), b);
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer:</summary>
@@ -360,6 +450,15 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 `3` will be printed twice because the expression `a + 2` is evaluated first,
@@ -388,6 +487,15 @@ int main()
     std::cout << b << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer:</summary>
@@ -526,6 +634,15 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Will it work if the type of <code>v2</code> is changed from <code>Vector</code> to <code>int</code>?</summary>
 
 
@@ -588,6 +705,15 @@ int main()
     std::cout << cooked.weight << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>

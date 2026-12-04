@@ -630,6 +630,15 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 `appleAmount` will be overwritten with `0` because a reference to it is passed to the function.
@@ -659,6 +668,15 @@ int main()
     std::cout << arm.power << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>

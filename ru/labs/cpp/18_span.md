@@ -532,6 +532,15 @@ int main()
 ```
 
 <details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 `arr` не изменится, поскольку функции была передана копия его значения.
@@ -554,6 +563,15 @@ int main()
     std::cout << arr[0] << std::endl;
 }
 ```
+
+<details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>

@@ -633,6 +633,15 @@ int main()
 ```
 
 <details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 `appleAmount` перезапишется на `0`, так как функции передастся ссылка на нее.
@@ -661,6 +670,15 @@ int main()
     std::cout << arm.power << std::endl;
 }
 ```
+
+<details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
