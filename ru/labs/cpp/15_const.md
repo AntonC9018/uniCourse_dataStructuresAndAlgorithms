@@ -44,6 +44,17 @@ std::cout << a << std::endl;
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Программа не скомпилируется: `a = 6` пытается изменить константный объект.
@@ -85,6 +96,17 @@ int main()
     std::cout << a.x << std::endl;
 }
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -129,6 +151,17 @@ const int& r = a;
 r = 6;
 std::cout << r << std::endl;
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -196,6 +229,17 @@ other = 6;
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Программа не скомпилируется на строке `int& other = r`.
@@ -230,6 +274,17 @@ int main()
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Программа не скомпилируется: `r.x = 3` пытается изменить целочисленное поле через константную ссылку.
@@ -252,6 +307,17 @@ int main()
     func(a);
 }
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -278,6 +344,17 @@ int main()
     std::cout << a << std::endl;
 }
 ```
+
+<details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#11-константный-аргумент-и-неконстантный-параметр)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -309,6 +386,17 @@ int main()
     std::cout << a.x << std::endl;
 }
 ```
+
+<details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#12-передача-константной-структуры-по-значению)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -344,6 +432,17 @@ int main()
 ```
 
 <details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#13-параметр--константная-ссылка)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Выведутся `1`, `5` и `3`.
@@ -364,6 +463,17 @@ const int* p = &a;
 *p = 6;
 std::cout << *p << std::endl;
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -423,6 +533,17 @@ int main()
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Программа не скомпилируется: `p->x = 3` пытается изменить объект через `const Position*`.
@@ -475,6 +596,17 @@ int main()
     q->x = 3;
 }
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -578,6 +710,17 @@ int main()
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Программа не скомпилируется на строке `return &a.x`.
@@ -612,6 +755,17 @@ int main()
 ```
 
 <details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/const/#22-возврат-указателя-хранящегося-в-поле)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Выведется `5`.
@@ -631,6 +785,17 @@ const std::array<int, 2> arr{ 1, 2 };
 arr[0] = 3;
 std::cout << arr[0] << std::endl;
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -664,6 +829,17 @@ std::cout << other[0] << std::endl;
 const std::array<int, 2> arr{ 1, 2 };
 int* p = arr.data();
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -736,6 +912,17 @@ int main()
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 В стандартном C++ программа не скомпилируется на строке `std::array<int, size> arr{}`.
@@ -759,6 +946,17 @@ int main()
     std::cout << arr[2] << std::endl;
 }
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>

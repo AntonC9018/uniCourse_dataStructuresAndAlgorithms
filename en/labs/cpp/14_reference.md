@@ -33,6 +33,17 @@ What will happen when this code is run? Why?
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 `5` is an rvalue, so it cannot appear on the left-hand side of an assignment.
@@ -42,6 +53,17 @@ What will happen when this code is run? Why?
 ```cpp
 int* a = &5;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -57,6 +79,17 @@ int* a = &(5 + 6);
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 The situation is similar: `(5 + 6)` is an rvalue.
@@ -67,6 +100,17 @@ It is impossible to take the address of an rvalue.
 ```cpp
 int& a = 5;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -200,6 +244,17 @@ int& b = a + 7;
 std::cout << a << std::endl;
 std::cout << b << std::endl;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -389,6 +444,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 This will not compile: a reference must be bound to a real variable of type `int`,
@@ -402,6 +468,17 @@ int main()
     int& x{ &nullptr };
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -630,6 +707,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#23-example-of-using-references-1)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 `appleAmount` will be overwritten with `0` because a reference to it is passed to the function.
@@ -659,6 +747,17 @@ int main()
     std::cout << arm.power << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#24-example-of-using-references-2)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>

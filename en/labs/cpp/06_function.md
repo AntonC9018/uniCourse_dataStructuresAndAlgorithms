@@ -38,6 +38,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#1-two-different-variables)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 One variable, `a`, is created in `main`; it has the value 5.
@@ -65,6 +76,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#2-two-variables-with-the-same-name)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 The situation is equivalent to the previous example.
@@ -87,6 +109,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 This code illustrates that the variable `b` ceases to exist after `func` returns.
@@ -107,6 +140,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 This code illustrates that the variable `a` in `main` is not visible inside `func`.
@@ -125,6 +169,17 @@ int main()
     func(a);
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#5-assigning-to-a-passed-variable)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer:</summary>
@@ -151,6 +206,17 @@ int main()
     func(a);
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#6-assigning-to-a-passed-variable-with-the-same-name)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer:</summary>
@@ -184,6 +250,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#7-passing-a-structure)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 Here, `A` is the parameter type.
@@ -210,6 +287,17 @@ int main()
     std::cout << a << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#8-passing-an-address)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer:</summary>
@@ -249,6 +337,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#9-passing-the-address-of-a-structure)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 The situation is similar to the one above.
@@ -272,6 +371,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#10-two-parameters-1)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 Although `func` returns a result, it is not saved anywhere.
@@ -293,6 +403,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#11-two-parameters-2)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 Both `b` and `s` will be 7.
@@ -310,6 +431,17 @@ int main()
     int s = func(func(1, func(2, b)), b);
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#12-passing-a-function-call-as-a-parameter)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer:</summary>
@@ -360,6 +492,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#14-copying-arguments)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 `3` will be printed twice because the expression `a + 2` is evaluated first,
@@ -388,6 +531,17 @@ int main()
     std::cout << b << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#15-passing-a-parameter-then-changing-it-after-the-call)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer:</summary>
@@ -526,6 +680,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#17-a-real-example-vector)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Will it work if the type of <code>v2</code> is changed from <code>Vector</code> to <code>int</code>?</summary>
 
 
@@ -590,6 +755,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#18-cooking-fish-changed-input-and-returned-value)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 It prints `7`, `100`, and `100`.
@@ -620,6 +796,17 @@ int main()
     f();
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/function/#19-advanced-level-data-in-uninitialized-variables)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>

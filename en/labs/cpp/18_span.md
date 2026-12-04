@@ -529,6 +529,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/span/#13-changing-elements-of-a-c-array-passed-as-a-parameter-1)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 `arr` will not change because a copy of the array was passed to the function.
@@ -551,6 +562,17 @@ int main()
     std::cout << arr[0] << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/span/#14-changing-elements-of-a-c-array-passed-as-a-parameter-2)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>

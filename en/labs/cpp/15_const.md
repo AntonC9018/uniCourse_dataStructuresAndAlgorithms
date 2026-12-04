@@ -44,6 +44,17 @@ std::cout << a << std::endl;
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 The program will not compile: `a = 6` tries to change a const object.
@@ -85,6 +96,17 @@ int main()
     std::cout << a.x << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -129,6 +151,17 @@ const int& r = a;
 r = 6;
 std::cout << r << std::endl;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -196,6 +229,17 @@ other = 6;
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 The program will not compile at `int& other = r`.
@@ -230,6 +274,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 The program will not compile: `r.x = 3` tries to change an integer field through a const reference.
@@ -252,6 +307,17 @@ int main()
     func(a);
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -278,6 +344,17 @@ int main()
     std::cout << a << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#11-a-const-argument-and-a-non-const-parameter)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -309,6 +386,17 @@ int main()
     std::cout << a.x << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#12-passing-a-const-structure-by-value)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -344,6 +432,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#13-a-const-reference-parameter)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 It prints `1`, `5`, and `3`.
@@ -364,6 +463,17 @@ const int* p = &a;
 *p = 6;
 std::cout << *p << std::endl;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -423,6 +533,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 The program will not compile: `p->x = 3` attempts to change the object through `const Position*`.
@@ -475,6 +596,17 @@ int main()
     q->x = 3;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -578,6 +710,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 The program will not compile at `return &a.x`.
@@ -612,6 +755,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/const/#22-returning-a-pointer-stored-in-a-field)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 It prints `5`.
@@ -631,6 +785,17 @@ const std::array<int, 2> arr{ 1, 2 };
 arr[0] = 3;
 std::cout << arr[0] << std::endl;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -664,6 +829,17 @@ Just as when copying a const structure, the copy can be changed independently of
 const std::array<int, 2> arr{ 1, 2 };
 int* p = arr.data();
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -736,6 +912,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 In standard C++, the program will not compile at `std::array<int, size> arr{}`.
@@ -760,6 +947,17 @@ int main()
     std::cout << arr[2] << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>

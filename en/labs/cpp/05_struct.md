@@ -144,6 +144,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 It will not compile because the expression `A{ 1, 2 }` has type `A`, while `a` has type `int`.
@@ -548,6 +559,17 @@ A* a{ &value };
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 It does not compile.
@@ -617,6 +639,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer:</summary>
 
 This is not allowed because structure `A` itself stores no data.
@@ -640,6 +673,17 @@ int main()
     std::cout << *fp << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer:</summary>

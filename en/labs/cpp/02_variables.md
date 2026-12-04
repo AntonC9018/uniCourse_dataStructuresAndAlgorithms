@@ -125,6 +125,17 @@ std::cout << a << std::endl;
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Correct answer:</summary>
 
 You cannot define two variables with the same name.
@@ -262,6 +273,17 @@ int a = (int b = 5);
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 It does not compile.
@@ -308,6 +330,17 @@ int a = "abc";
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Correct answer:</summary>
 
 The compiler reports a type incompatibility error.
@@ -320,6 +353,17 @@ You cannot write the string literal `"abc"` to a cell that stores an `int`.
 ```cpp
 "ggg" >> std::cout;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -495,6 +539,17 @@ a = "abc"; // error: `a` is `int`, it cannot become a string later
 auto a;
 a = 5;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>

@@ -61,6 +61,7 @@ jobs:
   # a GitHub Actions store cache uploaded each path serially and stretched the job
   # past ten minutes.
   visualization-tests:
+    if: github.event_name != 'pull_request' || contains(github.event.pull_request.labels.*.name, 'ci-ready')
     strategy:
       matrix:
         include:

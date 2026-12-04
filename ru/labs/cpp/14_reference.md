@@ -33,6 +33,17 @@ slug: ru/cpp/labs/reference
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 `5` это rvalue, ему нельзя присваивать значение, потому что оно не является объектом (lvalue).
@@ -42,6 +53,17 @@ slug: ru/cpp/labs/reference
 ```cpp
 int* a = &5;
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -57,6 +79,17 @@ int* a = &(5 + 6);
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Аналогичная ситуация, `(5 + 6)` это rvalue.
@@ -67,6 +100,17 @@ int* a = &(5 + 6);
 ```cpp
 int& a = 5;
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -202,6 +246,17 @@ int& b = a + 7;
 std::cout << a << std::endl;
 std::cout << b << std::endl;
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -391,6 +446,17 @@ int main()
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Это не скомпилируется: ссылка обязана быть привязана к настоящей переменной типа `int`,
@@ -404,6 +470,17 @@ int main()
     int& x{ &nullptr };
 }
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -633,6 +710,17 @@ int main()
 ```
 
 <details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#23-пример-использования-ссылок-1)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 `appleAmount` перезапишется на `0`, так как функции передастся ссылка на нее.
@@ -661,6 +749,17 @@ int main()
     std::cout << arm.power << std::endl;
 }
 ```
+
+<details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#24-пример-использования-ссылок-2)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>

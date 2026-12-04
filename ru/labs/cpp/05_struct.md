@@ -146,6 +146,17 @@ int main()
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ:</summary>
 
 Не скомпилируется, поскольку у выражения `A{ 1, 2 }` тип `A`, а у `a` тип `int`.
@@ -552,6 +563,17 @@ A* a{ &value };
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Не компилируется.
@@ -621,6 +643,17 @@ int main()
 ```
 
 <details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ:</summary>
 
 Подобное недопустимо, поскольку сама структура `A` не хранит никаких данных.
@@ -644,6 +677,17 @@ int main()
     std::cout << *fp << std::endl;
 }
 ```
+
+<details>
+<summary>Трассировка выполнения</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ:</summary>
