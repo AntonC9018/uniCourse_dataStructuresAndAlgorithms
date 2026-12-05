@@ -58,9 +58,11 @@ and `--punning` when it reads or writes through a pointer to another type or rea
 A `<!-- <visualization template="layout"> -->` tag, placed by hand inside an answer block,
 shows a struct's fields, padding and alignment.
 
-Use `--decoy` (`<!-- <visualization decoy> -->`) on examples that intentionally do not compile
-(excluding examples genuinely unsupported by the tracer), so a missing playground button or
-Execution trace block does not give away that the code fails to compile.
+Use `--decoy` (`<!-- <visualization decoy> -->`) on examples that intentionally do not compile,
+so a missing playground button or Execution trace block does not give away that the code fails
+to compile. Add `unsupported` (`<!-- <visualization decoy unsupported> -->`) when a decoy is
+placed on valid C++ that the tracer does not support, so it explains that the example is
+unsupported instead of claiming it does not compile.
 
 CI traces every tag, and a tag that cannot be traced fails the build,
 so run maintenance after tagging to check them.
