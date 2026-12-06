@@ -127,7 +127,7 @@ std::cout << a << std::endl;
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -276,7 +276,7 @@ int a = (int b = 5);
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -333,7 +333,7 @@ int a = "abc";
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -358,7 +358,7 @@ int a = "abc";
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -545,7 +545,7 @@ a = 5;
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 

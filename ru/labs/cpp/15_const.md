@@ -44,7 +44,7 @@ std::cout << a << std::endl;
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -98,7 +98,7 @@ int main()
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -153,7 +153,7 @@ std::cout << r << std::endl;
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -229,7 +229,7 @@ other = 6;
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -274,7 +274,7 @@ int main()
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -309,7 +309,7 @@ int main()
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -465,7 +465,7 @@ std::cout << *p << std::endl;
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -533,7 +533,7 @@ int main()
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -598,7 +598,7 @@ int main()
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -710,7 +710,7 @@ int main()
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -787,7 +787,7 @@ std::cout << arr[0] << std::endl;
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -831,7 +831,7 @@ int* p = arr.data();
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -912,7 +912,7 @@ int main()
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -948,7 +948,7 @@ int main()
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
