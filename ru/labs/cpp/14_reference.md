@@ -33,7 +33,7 @@ slug: ru/cpp/labs/reference
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -55,7 +55,7 @@ int* a = &5;
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -79,7 +79,7 @@ int* a = &(5 + 6);
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -102,7 +102,7 @@ int& a = 5;
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -248,7 +248,7 @@ std::cout << b << std::endl;
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -446,7 +446,7 @@ int main()
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -472,7 +472,7 @@ int main()
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 

@@ -109,7 +109,7 @@ int main()
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
@@ -140,7 +140,7 @@ int main()
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 

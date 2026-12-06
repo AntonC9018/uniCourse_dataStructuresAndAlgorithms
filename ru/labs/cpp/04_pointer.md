@@ -166,7 +166,7 @@ std::cout << std::endl;
 ```
 
 <details>
-<summary>Трассировка выполнения</summary>
+<summary>Выполнение по шагам</summary>
 
 <!-- <visualization decoy> -->
 
