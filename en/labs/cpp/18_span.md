@@ -363,7 +363,7 @@ This can be combined with the previous hint.
 </details>
 
 <details>
-<summary>Answer</summary>
+<summary>Answer (C array)</summary>
 
 Divide the number of bytes occupied by the array by
 the number of bytes occupied by one element to get the number of elements.
@@ -393,6 +393,27 @@ constexpr size_t len{ sizeof(arr) / sizeof(arr[0]) };
 
 `sizeof(arr[0])` yields a constant because `sizeof` considers only the *type of the expression* —
 the `arr[0]` operation will not actually be evaluated — the compiler looks at the type the expression *would* have.
+</details>
+
+<details>
+<summary>Answer (<code>std::array</code>)</summary>
+
+A `std::array` knows its length, because the length is part of its type,
+and offers it through the `.size()` method:
+```cpp
+std::array<int, 3> arr{};
+size_t len{ arr.size() };
+```
+
+`.size()` returns `3`. For `std::array` it is a `constexpr` function,
+so the result can also be used as a compile-time constant:
+```cpp
+constexpr size_t len{ arr.size() };
+std::array<int, len> arr1{};
+```
+
+No `sizeof` arithmetic is needed here, and the length cannot be written down incorrectly,
+because `size()` reads it from the type of the array itself.
 </details>
 
 ### 9. Passing an array using a pointer and a length parameter
