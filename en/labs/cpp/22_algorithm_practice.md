@@ -46,6 +46,10 @@ and, conversely, you should be able to turn a verbal description of an operation
 
 ## Practical task with explanations
 
+> You do not have to implement everything listed here.
+> These problems are given for practice: solve as many as you need to build up your confidence,
+> then move on.
+
 - Write a function that multiplies the corresponding elements of 2 arrays, storing the results in the 1st array.
 
 <details>

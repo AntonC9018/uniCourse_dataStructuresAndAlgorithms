@@ -333,6 +333,10 @@ int main()
 
 ## Practice tasks
 
+> You do not have to implement everything listed here.
+> These problems are given for practice: solve as many as you need to build up your confidence,
+> then move on.
+
 - **Battery charge.** A phone has a charge level expressed as a percentage.
   Each minute on the charger adds 1%, but the charge cannot go above 100%.
   Write a function that charges the battery and returns nothing —

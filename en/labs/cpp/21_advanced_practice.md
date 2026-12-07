@@ -203,6 +203,10 @@ that is what `try_take_out` is for.
 
 ## Practice tasks
 
+> You do not have to implement everything listed here.
+> These problems are given for practice: solve as many as you need to build up your confidence,
+> then move on.
+
 - **Bookshelf.** A shelf holds 5 books. Each book has a title.
   Put the Atlas at shelf 2 and remove the book from shelf 0.
   Count how many shelves are empty.

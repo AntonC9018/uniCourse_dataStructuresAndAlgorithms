@@ -16,6 +16,10 @@ All positions are supplied; no search is needed.
 The first three problems and the advanced byte-storage problem have possible solutions.
 Solve the remaining problems yourself.
 
+> You do not have to implement everything listed here.
+> These problems are given for practice: solve as many as you need to build up your confidence,
+> then move on.
+
 ### 1. Rebuilding a matchstick display
 
 Digits are built from matchsticks in the shape of a seven-segment display.

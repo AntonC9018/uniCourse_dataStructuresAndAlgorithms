@@ -15,6 +15,10 @@ slug: en/cpp/labs/application-practice
 Choose a game and build a complete, playable application.
 These tasks have no supplied solutions.
 
+> You do not have to implement everything listed here.
+> These problems are given for practice: solve as many as you need to build up your confidence,
+> then move on.
+
 If you are making a game, use a graphics library to display it.
 
 Use your domain modeling skills to represent the game's state with appropriate structures.
