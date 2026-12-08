@@ -31,6 +31,17 @@ std::cout << std::endl;
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/c-array/#1-array)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 
 <summary>
 
@@ -187,6 +198,17 @@ std::cout << std::endl;
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/c-array/#6-reading-by-index)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 You can use a variable or expression to specify an index.
@@ -204,6 +226,17 @@ std::cout << std::endl;
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/c-array/#7-writing-by-index)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 You can also write by index using an index produced by an expression.
@@ -219,6 +252,17 @@ std::cout << std::endl;
 std::cout << index;
 std::cout << std::endl;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/c-array/#8-an-expression-as-an-index)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -242,6 +286,17 @@ std::cout << std::endl;
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/c-array/#9-copying-an-array-element-into-a-variable)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 On the line `int it { arr[index] }`, the *value `1`* is copied into `it`,
@@ -263,6 +318,17 @@ std::cout << arr[1] << std::endl;
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization types> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/c-array/#10-auto-from-an-array-element)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 `arr[1]` has type `int`, so `value` has type `int`.
@@ -278,6 +344,17 @@ auto p{ &arr[1] };
 *p = 9;
 std::cout << arr[1] << std::endl;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization types> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/c-array/#11-auto-from-an-array-element-address)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -300,6 +377,17 @@ std::cout << arr[1] << std::endl;
 std::cout << *arr[0] << std::endl;
 std::cout << *arr[1] << std::endl;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/c-array/#12-a-pointer-as-the-element-type)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -330,6 +418,17 @@ std::cout << std::endl;
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization types> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/c-array/#13-using-an-array-as-a-pointer)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 When `arr` is used as an expression in `int* p = arr`,
@@ -349,6 +448,17 @@ auto p{ arr };
 *p = 8;
 std::cout << arr[0] << std::endl;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization types> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/c-array/#14-auto-from-an-array-expression)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -383,6 +493,18 @@ int arr1[2]{ 1, 2 };
 int arr2[2]{ 3, 4 };
 arr1 = arr2;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization decoy> -->
+
+This example does not compile, so there is no execution trace.
+
+<!-- </visualization> -->
+
+</details>
+
 <details>
 <summary>Answer</summary>
 
@@ -397,6 +519,18 @@ int arr1[2]{ 1, 2 };
 int arr2[2]{ 3, 4 };
 *arr1 = *arr2;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/c-array/#17-array-assignment-2)
+
+<!-- </visualization> -->
+
+</details>
+
 <details>
 <summary>Answer</summary>
 
@@ -419,6 +553,18 @@ No whole-array assignment occurs.
 int arr[2]{ 1, 2 };
 int x = arr;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization types> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/c-array/#18-assigning-an-array-to-an-int-variable)
+
+<!-- </visualization> -->
+
+</details>
+
 <details>
 <summary>Answer</summary>
 
