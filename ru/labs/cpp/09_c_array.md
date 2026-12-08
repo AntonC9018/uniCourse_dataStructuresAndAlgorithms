@@ -31,6 +31,17 @@ std::cout << std::endl;
 ```
 
 <details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/c-array/#1-массив)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 
 <summary>
 
@@ -188,6 +199,17 @@ std::cout << std::endl;
 ```
 
 <details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/c-array/#6-чтение-по-индексу)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Можно использовать "номер переменной" (индекс) 
@@ -206,6 +228,17 @@ std::cout << std::endl;
 ```
 
 <details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/c-array/#7-вписывание-по-индексу)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Запись по индексу тоже можно делать исходя из индекса,
@@ -222,6 +255,17 @@ std::cout << std::endl;
 std::cout << index;
 std::cout << std::endl;
 ```
+
+<details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/c-array/#8-выражение-как-индекс)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -245,6 +289,17 @@ std::cout << std::endl;
 ```
 
 <details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/c-array/#9-связь-переменной-и-массива-после-перезаписи)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 В `it` на строчке `int it { arr[index] }` будет скопировано *значение `1`*,
@@ -266,6 +321,17 @@ std::cout << arr[1] << std::endl;
 ```
 
 <details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization types> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/c-array/#10-auto-из-элемента-массива)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 У `arr[1]` тип `int`, поэтому у `value` тип `int`.
@@ -281,6 +347,17 @@ auto p{ &arr[1] };
 *p = 9;
 std::cout << arr[1] << std::endl;
 ```
+
+<details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization types> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/c-array/#11-auto-из-адреса-элемента-массива)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -303,6 +380,17 @@ std::cout << arr[1] << std::endl;
 std::cout << *arr[0] << std::endl;
 std::cout << *arr[1] << std::endl;
 ```
+
+<details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/c-array/#12-указатель-как-тип-элемента)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -333,6 +421,17 @@ std::cout << std::endl;
 ```
 
 <details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization types> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/c-array/#13-использование-массива-как-адрес)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Когда `arr` используется в качестве выражения в `int* p = arr`,
@@ -352,6 +451,17 @@ auto p{ arr };
 *p = 8;
 std::cout << arr[0] << std::endl;
 ```
+
+<details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization types> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/c-array/#14-auto-из-выражения-массива)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -386,6 +496,18 @@ int arr1[2]{ 1, 2 };
 int arr2[2]{ 3, 4 };
 arr1 = arr2;
 ```
+
+<details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization decoy> -->
+
+Этот пример не компилируется, поэтому трассировки выполнения нет.
+
+<!-- </visualization> -->
+
+</details>
+
 <details>
 <summary>Ответ</summary>
 
@@ -400,6 +522,18 @@ int arr1[2]{ 1, 2 };
 int arr2[2]{ 3, 4 };
 *arr1 = *arr2;
 ```
+
+<details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/c-array/#17-присваивание-массива-2)
+
+<!-- </visualization> -->
+
+</details>
+
 <details>
 <summary>Ответ</summary>
 
@@ -422,6 +556,18 @@ int* second{ &arr2[0] };
 int arr[2]{ 1, 2 };
 int x = arr;
 ```
+
+<details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization types> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/c-array/#18-присваивание-массива-в-переменную-типа-int)
+
+<!-- </visualization> -->
+
+</details>
+
 <details>
 <summary>Ответ</summary>
 
