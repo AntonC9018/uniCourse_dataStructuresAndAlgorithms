@@ -33,6 +33,17 @@ std::cout << std::endl;
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/pointer-arithmetic/#1-moving-a-pointer-by-1)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 `p + 1` advances the pointer by 1 element—that is, by 1 `int`, which is typically 4 bytes.
@@ -62,6 +73,17 @@ int main()
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/pointer-arithmetic/#2-returning-the-next-array-element-address)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 It prints `8`.
@@ -80,6 +102,17 @@ int* p = &arr[0];
 std::cout << *p << std::endl;
 std::cout << arr[1] << std::endl;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/pointer-arithmetic/#3-accessing-an-array-element-through-an-expression)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -104,6 +137,17 @@ ptrdiff_t x1 = pStart - p;
 std::cout << x1;
 std::cout << std::endl;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/pointer-arithmetic/#4-subtracting-pointers)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -169,6 +213,17 @@ int main()
     std::cout << distance << std::endl;
 }
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/pointer-arithmetic/#6-subtracting-byte-element-pointers)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
@@ -349,6 +404,17 @@ std::cout << neighbor << std::endl;
 ```
 
 <details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/pointer-arithmetic/#11-reading-past-a-one-element-array-advanced)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 Advancing by one element goes past the only element of `value`.
@@ -369,6 +435,17 @@ int* past{ arr.data() + arr.size() };
 *past = 7;
 std::cout << neighbor << std::endl;
 ```
+
+<details>
+<summary>Execution trace</summary>
+
+<!-- <visualization> -->
+
+[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/pointer-arithmetic/#12-writing-past-an-array-advanced)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Answer</summary>
