@@ -33,6 +33,17 @@ std::cout << std::endl;
 ```
 
 <details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/pointer-arithmetic/#1-переход-адреса-на-1)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 `p + 1` перемещает указатель на 1 базовый элемент, то есть на 1 `int`, то есть на 4.
@@ -62,6 +73,17 @@ int main()
 ```
 
 <details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/pointer-arithmetic/#2-возврат-адреса-следующего-элемента-массива)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Печатает `8`.
@@ -80,6 +102,17 @@ int* p = &arr[0];
 std::cout << *p << std::endl;
 std::cout << arr[1] << std::endl;
 ```
+
+<details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/pointer-arithmetic/#3-переход-по-адресу-из-выражения)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -104,6 +137,17 @@ ptrdiff_t x1 = pStart - p;
 std::cout << x1;
 std::cout << std::endl;
 ```
+
+<details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/pointer-arithmetic/#4-отнимание-указателей)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -169,6 +213,17 @@ int main()
     std::cout << distance << std::endl;
 }
 ```
+
+<details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/pointer-arithmetic/#6-вычитание-указателей-на-однобайтовые-элементы)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
@@ -349,6 +404,17 @@ std::cout << neighbor << std::endl;
 ```
 
 <details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/pointer-arithmetic/#11-чтение-за-пределами-массива-из-одного-элемента-углублённый-уровень)
+
+<!-- </visualization> -->
+
+</details>
+
+<details>
 <summary>Ответ</summary>
 
 Переход на один элемент вперёд выходит за единственный элемент `value`.
@@ -369,6 +435,17 @@ int* past{ arr.data() + arr.size() };
 *past = 7;
 std::cout << neighbor << std::endl;
 ```
+
+<details>
+<summary>Выполнение по шагам</summary>
+
+<!-- <visualization> -->
+
+[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/pointer-arithmetic/#12-запись-за-пределами-массива-углублённый-уровень)
+
+<!-- </visualization> -->
+
+</details>
 
 <details>
 <summary>Ответ</summary>
