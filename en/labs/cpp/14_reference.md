@@ -128,17 +128,6 @@ std::cout << b << std::endl;
 ```
 
 <details>
-<summary>Execution trace</summary>
-
-<!-- <visualization> -->
-
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/reference/#5-reference-from-a-variable)
-
-<!-- </visualization> -->
-
-</details>
-
-<details>
 <summary>Answer</summary>
 
 Here, `b` is a *reference* to `a`.

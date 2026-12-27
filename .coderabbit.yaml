@@ -1,0 +1,14 @@
+# Reviews are requested one bot at a time by review-bots (nix-config).
+inheritance: true
+reviews:
+  auto_review:
+    enabled: false
+  path_filters:
+    - "!**/*.lock"
+    - "!**/package-lock.json"
+    - "!**/pnpm-lock.yaml"
+    - "!**/go.sum"
+    - "!**/*.min.js"
+    - "!**/*.snap"
+    - "!**/dist/**"
+    - "!**/generated/**"

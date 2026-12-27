@@ -129,17 +129,6 @@ std::cout << b << std::endl;
 ```
 
 <details>
-<summary>Выполнение по шагам</summary>
-
-<!-- <visualization> -->
-
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/reference/#5-ссылка-из-переменной)
-
-<!-- </visualization> -->
-
-</details>
-
-<details>
 <summary>Ответ</summary>
 
 Здесь, в `b` сохраняется *ссылка* на `a`.

@@ -1,0 +1,4 @@
+{
+  "autoReview": [],
+  "ignorePatterns": "**/*.lock\n**/package-lock.json\n**/pnpm-lock.yaml\n**/go.sum\n**/*.min.js\n**/*.snap\n**/dist/**\n**/generated/**"
+}
