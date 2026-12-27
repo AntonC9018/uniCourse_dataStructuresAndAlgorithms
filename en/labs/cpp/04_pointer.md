@@ -105,17 +105,6 @@ std::cout << std::endl;
 ```
 
 <details>
-<summary>Execution trace</summary>
-
-<!-- <visualization> -->
-
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/pointer/#2-address-of-an-uninitialized-variable)
-
-<!-- </visualization> -->
-
-</details>
-
-<details>
 <summary>Answer:</summary>
 
 You can take the address of an uninitialized variable.
@@ -674,17 +663,6 @@ If the `static_cast<void*>` is omitted, the conversion from `void**` to `void*` 
 int* p{};
 std::cout << p << std::endl;
 ```
-
-<details>
-<summary>Execution trace</summary>
-
-<!-- <visualization> -->
-
-[▶ Step through this example on the course site](https://cpp.curmanschii.top/en/cpp/labs/pointer/#21-empty-pointer-initialization)
-
-<!-- </visualization> -->
-
-</details>
 
 <details>
 <summary>Answer</summary>

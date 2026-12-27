@@ -105,17 +105,6 @@ std::cout << std::endl;
 ```
 
 <details>
-<summary>Выполнение по шагам</summary>
-
-<!-- <visualization> -->
-
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/pointer/#2-адрес-неинициализированной-переменной)
-
-<!-- </visualization> -->
-
-</details>
-
-<details>
 <summary>Ответ:</summary>
 
 Можно брать адрес неинициализированной переменной.
@@ -674,17 +663,6 @@ std::cout << std::endl;
 int* p{};
 std::cout << p << std::endl;
 ```
-
-<details>
-<summary>Выполнение по шагам</summary>
-
-<!-- <visualization> -->
-
-[▶ Пошаговое выполнение на сайте курса](https://cpp.curmanschii.top/ru/cpp/labs/pointer/#21-пустая-инициализация-указателя)
-
-<!-- </visualization> -->
-
-</details>
 
 <details>
 <summary>Ответ</summary>
