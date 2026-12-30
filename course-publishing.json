@@ -116,8 +116,17 @@
     "enforce_admins": false,
     "pages_url": "https://cpp.curmanschii.top"
   },
+  "videos": {},
   "navigation": {
     "group_labels": {
+      "videos": {
+        "en": "Videos",
+        "ru": "Видео"
+      },
+      "algorithms-ru": {
+        "en": "Algorithms",
+        "ru": "Алгоритмы"
+      },
       "common": {
         "en": "Common",
         "ru": "Общие темы"
