@@ -143,7 +143,7 @@ RAM[3] <- R0
 64 1 1
 ```
 
-[Связанный пример архитектуры](https://github.com/AntonC9018/uniCourse_dataStructuresAndAlgorithms/blob/e6a198dd9d5f56bde01e2f74f0d71bf253316d82/en/01_computer_architecture/doc.md#instructions-and-a-computer-program-example), зафиксированный в репозитории, использует другие придуманные коды операций и адреса. Это связанный концептуальный источник, а не точная репозиторная копия программы из этого видео. Соответствующая упрощённая загрузка там выглядит так:
+[Связанный пример архитектуры](https://github.com/AntonC9018/uniCourse_dataStructuresAndAlgorithms/blob/3c9e708d38fbaa21cdb8980e54140b01ad3f9461/en/01_computer_architecture/doc.md#instructions-and-a-computer-program-example), зафиксированный в репозитории, использует другие придуманные коды операций и адреса. Это связанный концептуальный источник, а не точная репозиторная копия программы из этого видео. Соответствующая упрощённая загрузка там выглядит так:
 
 ```text
 15 102 0

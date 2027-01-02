@@ -120,7 +120,7 @@ int dist_tree_enemy = x_dist_1 + y_dist_1; // 5
 
 [00:06:19](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=379s) Pentru a înțelege următoarea curățenie, revenim la modul cum se execută variabilele și expresiile. **Alocarea** furnizează stocare pentru fiecare variabilă; înregistrarea numește această stocare locală temporară **stivă** la [00:06:31](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=391s). O **celulă de memorie** desenată înseamnă stocare pentru o valoare.
 
-O [explicație înrudită comisă a stivei](https://github.com/AntonC9018/uniCourse_dataStructuresAndAlgorithms/blob/e6a198dd9d5f56bde01e2f74f0d71bf253316d82/en/05_programming_fundamentals/doc.md#the-stack) ilustrează locale separate în apelant și apelat. Este fundal, nu programul înregistrat. Ideea ei poate fi redusă la:
+O [explicație înrudită comisă a stivei](https://github.com/AntonC9018/uniCourse_dataStructuresAndAlgorithms/blob/3c9e708d38fbaa21cdb8980e54140b01ad3f9461/en/05_programming_fundamentals/doc.md#the-stack) ilustrează locale separate în apelant și apelat. Este fundal, nu programul înregistrat. Ideea ei poate fi redusă la:
 
 ```cpp
 void f()

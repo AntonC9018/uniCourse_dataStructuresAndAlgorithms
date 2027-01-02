@@ -142,7 +142,7 @@ The first zero is a RAM address. The second zero is a register index. They have 
 64 1 1
 ```
 
-The [related committed architecture example](https://github.com/AntonC9018/uniCourse_dataStructuresAndAlgorithms/blob/e6a198dd9d5f56bde01e2f74f0d71bf253316d82/en/01_computer_architecture/doc.md#instructions-and-a-computer-program-example) uses different invented opcodes and addresses. It is a related conceptual source, not an exact repository copy of this video's program. Its corresponding simplified load is:
+The [related committed architecture example](https://github.com/AntonC9018/uniCourse_dataStructuresAndAlgorithms/blob/3c9e708d38fbaa21cdb8980e54140b01ad3f9461/en/01_computer_architecture/doc.md#instructions-and-a-computer-program-example) uses different invented opcodes and addresses. It is a related conceptual source, not an exact repository copy of this video's program. Its corresponding simplified load is:
 
 ```text
 15 102 0

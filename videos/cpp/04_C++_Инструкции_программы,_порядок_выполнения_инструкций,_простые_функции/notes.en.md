@@ -35,7 +35,7 @@ The recording's intermediate programs below are **simplified reconstructions**, 
 
 [00:00:54](https://www.youtube.com/watch?v=Z8AFpeE7hOo&t=54s) The recording explains that these beginner examples do not directly select a processor register or read a chosen fixed address. A **register** is storage inside the processor, and an **address** identifies a memory location. The intended lesson is that access goes through a language abstraction, rather than requiring you to choose hardware locations.
 
-This needs a qualification: C++ does support access through **pointers**, values holding memory addresses, when the access is valid. “You cannot read a fixed address” is therefore a simplification of this lesson's approach, not a universal limitation of C++. The [related committed memory explanation](https://github.com/AntonC9018/uniCourse_dataStructuresAndAlgorithms/blob/e6a198dd9d5f56bde01e2f74f0d71bf253316d82/en/05_programming_fundamentals/doc.md#writing-to-a-memory-address) demonstrates this distinction. This shortened example is an accuracy clarification, **not an operation taught in the video**:
+This needs a qualification: C++ does support access through **pointers**, values holding memory addresses, when the access is valid. “You cannot read a fixed address” is therefore a simplification of this lesson's approach, not a universal limitation of C++. The [related committed memory explanation](https://github.com/AntonC9018/uniCourse_dataStructuresAndAlgorithms/blob/3c9e708d38fbaa21cdb8980e54140b01ad3f9461/en/05_programming_fundamentals/doc.md#writing-to-a-memory-address) demonstrates this distinction. This shortened example is an accuracy clarification, **not an operation taught in the video**:
 
 ```cpp
 int value = 0;

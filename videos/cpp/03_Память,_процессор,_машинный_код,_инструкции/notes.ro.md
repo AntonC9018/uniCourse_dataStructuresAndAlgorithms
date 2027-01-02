@@ -143,7 +143,7 @@ Primul zero este o adresă RAM. Al doilea zero este un indice de registru. Au ro
 64 1 1
 ```
 
-[Exemplul de arhitectură corespunzător, aflat în repo](https://github.com/AntonC9018/uniCourse_dataStructuresAndAlgorithms/blob/e6a198dd9d5f56bde01e2f74f0d71bf253316d82/en/01_computer_architecture/doc.md#instructions-and-a-computer-program-example) folosește alte coduri de operație și alte adrese inventate. Este o sursă conceptuală conexă, nu o copie exactă în repo a programului din acest videoclip. Încărcarea sa simplificată corespunzătoare este:
+[Exemplul de arhitectură corespunzător, aflat în repo](https://github.com/AntonC9018/uniCourse_dataStructuresAndAlgorithms/blob/3c9e708d38fbaa21cdb8980e54140b01ad3f9461/en/01_computer_architecture/doc.md#instructions-and-a-computer-program-example) folosește alte coduri de operație și alte adrese inventate. Este o sursă conceptuală conexă, nu o copie exactă în repo a programului din acest videoclip. Încărcarea sa simplificată corespunzătoare este:
 
 ```text
 15 102 0

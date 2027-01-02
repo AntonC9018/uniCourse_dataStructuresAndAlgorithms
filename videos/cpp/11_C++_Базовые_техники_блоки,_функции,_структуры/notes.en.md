@@ -119,7 +119,7 @@ int dist_tree_enemy = x_dist_1 + y_dist_1; // 5
 
 [00:06:19](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=379s) To understand the next cleanup, revisit how variables and expressions execute. **Allocation** provides storage for each variable; the recording calls this temporary local storage the **stack** at [00:06:31](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=391s). A drawn **memory cell** means storage for a value.
 
-A [related committed stack explanation](https://github.com/AntonC9018/uniCourse_dataStructuresAndAlgorithms/blob/e6a198dd9d5f56bde01e2f74f0d71bf253316d82/en/05_programming_fundamentals/doc.md#the-stack) illustrates separate locals in caller and callee. It is background, not the recorded program. Its idea can be reduced to:
+A [related committed stack explanation](https://github.com/AntonC9018/uniCourse_dataStructuresAndAlgorithms/blob/3c9e708d38fbaa21cdb8980e54140b01ad3f9461/en/05_programming_fundamentals/doc.md#the-stack) illustrates separate locals in caller and callee. It is background, not the recorded program. Its idea can be reduced to:
 
 ```cpp
 void f()

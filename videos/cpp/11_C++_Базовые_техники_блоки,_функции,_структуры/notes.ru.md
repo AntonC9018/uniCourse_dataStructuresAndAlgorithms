@@ -120,7 +120,7 @@ int dist_tree_enemy = x_dist_1 + y_dist_1; // 5
 
 [00:06:19](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=379s) Чтобы понять следующую очистку, вернёмся к тому, как выполняются переменные и выражения. **Выделение памяти** предоставляет место для хранения каждой переменной; в записи это временное локальное хранение называется **стеком** в [00:06:31](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=391s). Нарисованная **ячейка памяти** означает место для хранения значения.
 
-[Связанное опубликованное объяснение стека](https://github.com/AntonC9018/uniCourse_dataStructuresAndAlgorithms/blob/e6a198dd9d5f56bde01e2f74f0d71bf253316d82/en/05_programming_fundamentals/doc.md#the-stack) иллюстрирует отдельные локальные переменные у вызывающей и вызываемой сторон. Это фон, а не записанная программа. Её идею можно свести к:
+[Связанное опубликованное объяснение стека](https://github.com/AntonC9018/uniCourse_dataStructuresAndAlgorithms/blob/3c9e708d38fbaa21cdb8980e54140b01ad3f9461/en/05_programming_fundamentals/doc.md#the-stack) иллюстрирует отдельные локальные переменные у вызывающей и вызываемой сторон. Это фон, а не записанная программа. Её идею можно свести к:
 
 ```cpp
 void f()
