@@ -13,7 +13,7 @@ Termenii folosiți pe parcurs sunt:
 - **Adresă:** numărul care identifică o poziție din RAM. Adresa unei celule și valoarea stocată acolo sunt lucruri distincte.
 - **Date și tip:** datele sunt valoarea asupra căreia lucrează un program; un tip descrie cum este interpretată o valoare și ce operații au sens pentru ea.
 - **Caracter și șir de caractere:** un caracter este un simbol de text, precum `A`; un șir de caractere este o succesiune de caractere.
-- **Procesor (CPU, unitate centrală de prelucrare):** componenta care execută instrucțiunile. O **instrucțiune** este o [redacted] disponibilă procesorului.
+- **Procesor (CPU, unitate centrală de prelucrare):** componenta care execută instrucțiunile. O **instrucțiune** este o operație de bază disponibilă procesorului.
 - **ISA (arhitectură de set de instrucțiuni):** instrucțiunile acceptate de procesor și regulile pentru reprezentarea și utilizarea lor.
 - **Registru:** o locație mică de stocare în interiorul CPU, folosită ca memorie de lucru. Un **indice de registru** identifică un registru distinct de adresele RAM.
 - **Încărcare și stocare:** o încărcare copiază o valoare din RAM într-un registru; o stocare copiază o valoare dintr-un registru în RAM.
@@ -63,7 +63,7 @@ Ambele interpretări folosesc aceeași valoare numerică stocată. Tipul din pro
 
 ## Procesorul și setul său de instrucțiuni
 
-[00:02:42](https://www.youtube.com/watch?v=Bmae710korE&t=162s) **Procesorul**, sau CPU, este a doua componentă. El poate citi valori din memorie, dar sarcina lui principală este executarea **instrucțiunilor**: [redacted] definite pentru acel procesor.
+[00:02:42](https://www.youtube.com/watch?v=Bmae710korE&t=162s) **Procesorul**, sau CPU, este a doua componentă. El poate citi valori din memorie, dar sarcina lui principală este executarea **instrucțiunilor**: operații de bază definite pentru acel procesor.
 
 [00:02:56](https://www.youtube.com/watch?v=Bmae710korE&t=176s) Exemple includ citirea unei valori, adunarea, scăderea, înmulțirea și testarea unei proprietăți a unui număr. Înregistrarea menționează și testarea divizibilității cu unu; pentru un întreg, acel test reușește întotdeauna. Ideea exemplelor este mica anvergură a fiecărei acțiuni, nu un anumit catalog de instrucțiuni al unui CPU real.
 
