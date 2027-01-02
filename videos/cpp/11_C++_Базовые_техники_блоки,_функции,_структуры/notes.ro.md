@@ -1,3 +1,6 @@
+> Această notă a fost generată de AI (gpt-6.1-sol) pe baza videoclipului asociat și poate conține greșeli. Verificați videoclipul și sursele citate atunci când acuratețea contează.
+> Traducerea în limba română a fost generată de AI (handy/muse-glimmer-1.5:latest) din nota în limba engleză și poate conține greșeli. Verificați nota originală atunci când acuratețea contează.
+
 # De la un calcul pe grilă la blocuri, funcții și structuri
 
 Această lecție dezvoltă trei moduri de a face un program C++ mai ușor de modificat: dăm calculațiilor pe termen scurt propriile blocuri, muncii repetate o funcție și datelor înrudite o structură. Exemplul este distanța dintre obiecte dintr-un joc. Urmați fiecare versiune înainte de a trece la următoarea: fiecare îmbunătățire răspunde unei probleme scoase la iveală de versiunea anterioară.
