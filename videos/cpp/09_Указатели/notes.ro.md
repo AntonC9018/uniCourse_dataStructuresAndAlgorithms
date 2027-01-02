@@ -20,7 +20,7 @@ Termenii de care vei avea nevoie sunt:
 - **Conversie explicită și ordine little-endian:** o conversie explicită (*cast*) cere în mod explicit schimbarea tipului. Un **cast în stil C** scrie tipul destinație între paranteze înaintea operandului; **`reinterpret_cast`** este sintaxa C++ pentru o reinterpretare explicită. **`unsigned char`** este un tip de caracter fără semn, permis pentru accesul pe octeți. Un **alias** de tip este alt nume pentru același tip. Ordinea little-endian plasează octetul cel mai puțin semnificativ al unui întreg pe mai mulți octeți la adresa cea mai mică.
 - **Comportament nedefinit:** o operație pentru care C++ nu specifică niciun rezultat obligatoriu; accesarea unui obiect printr-un tip nepotrivit sau în afara memoriei lui poate produce acest lucru.
 
-Pentru exerciții conexe, folosește laboratorul [Pointeri](../../../en/labs/cpp/03_pointer.md) din repozitoriu. Acesta conține exerciții dincolo de această înregistrare; acelea sunt studiu suplimentar opțional.
+Pentru exerciții conexe, folosește laboratorul [Pointeri](../../../en/labs/cpp/04_pointer.md) din repozitoriu. Acesta conține exerciții dincolo de această înregistrare; acelea sunt studiu suplimentar opțional.
 
 **Domeniul de aplicare.** Lecția acoperă adresele, `int*`, `&`, citirea și scrierea prin `*`, compatibilitatea tipurilor de pointeri și un experiment explicit de conversie către un pointer pe octet. Memoria virtuală și alinierea sunt doar amintite pe scurt. Codificarea detaliată a numerelor este amânată la un videoclip separat. Experimentul de scriere pe octeți servește înțelegerii reprezentării, nu este o metodă recomandată de a atribui valori obișnuite unor întregi.
 

@@ -23,7 +23,7 @@ These terms will be used throughout:
 - **String, string literal, and string view:** a string represents text. A quoted string literal writes text directly into the program. `std::string` owns text; `std::string_view` refers to existing text without owning it.
 - **Unit and temporary value:** the lesson's `Unit` structure combines a position and a display name. A temporary value can be built directly inside an expression without a separate named variable.
 
-Related practice is available in the [functions lab](../../../en/labs/cpp/07_function.md), [structures lab](../../../en/labs/cpp/06_struct.md), and [modeling lab](../../../en/labs/cpp/08_modeling.md). These are exercise documents, not snapshots of the program edited in the recording.
+Related practice is available in the [functions lab](../../../en/labs/cpp/06_function.md), [structures lab](../../../en/labs/cpp/05_struct.md), and [modeling lab](../../../en/labs/cpp/07_modeling.md). These are exercise documents, not snapshots of the program edited in the recording.
 
 The scope is this small calculation and its execution, not a complete game or a pathfinding implementation. Obstacles and diagonal movement are not handled. The memory drawings explain data flow and lifetimes rather than mandating physical storage or instruction order. Code samples below are simplified reconstructions of timestamped video states, with consistent spelling and explicit standard-library names. The recorded file is `test.cpp`; its app-provided local history contains no commits, so no exact commit-pinned version of that file is available.
 

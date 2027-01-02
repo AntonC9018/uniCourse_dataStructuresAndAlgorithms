@@ -19,7 +19,7 @@ The terms you will need are:
 - **Cast and little-endian order:** a cast explicitly requests a type conversion. A **C-style cast** writes the destination type in parentheses before its operand; **`reinterpret_cast`** is C++ syntax for an explicit reinterpretation. **`unsigned char`** is an unsigned character type permitted for byte access. A type **alias** is another name for the same type. Little-endian order places the least significant byte of a multi-byte integer at its lowest address.
 - **Undefined behavior:** an operation for which C++ specifies no required result; accessing an object through an inappropriate type or outside its storage can cause this.
 
-For related practice, use the repository's [Pointers lab](../../../en/labs/cpp/03_pointer.md). It includes exercises beyond this recording; those are optional further study.
+For related practice, use the repository's [Pointers lab](../../../en/labs/cpp/04_pointer.md). It includes exercises beyond this recording; those are optional further study.
 
 **Scope.** The lesson covers addresses, `int*`, `&`, reading and writing through `*`, pointer type compatibility, and one explicit byte-cast experiment. It only mentions virtual memory and alignment briefly. Detailed number encoding is deferred to a separate video. The byte-writing experiment is for understanding the layout, not a recommended way to assign ordinary integers.
 
