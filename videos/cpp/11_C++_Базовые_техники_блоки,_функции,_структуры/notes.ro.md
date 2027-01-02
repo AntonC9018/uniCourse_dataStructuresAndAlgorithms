@@ -1,6 +1,3 @@
-> Această notă a fost generată de AI (gpt-6.1-sol) pe baza videoclipului asociat și poate conține greșeli. Verificați videoclipul și sursele citate atunci când acuratețea contează.
-> Traducerea în limba română a fost generată de AI (handy/muse-glimmer-1.5:latest) din nota în limba engleză și poate conține greșeli. Verificați nota originală atunci când acuratețea contează.
-
 # De la un calcul pe grilă la blocuri, funcții și structuri
 
 Această lecție dezvoltă trei moduri de a face un program C++ mai ușor de modificat: dăm calculațiilor pe termen scurt propriile blocuri, muncii repetate o funcție și datelor înrudite o structură. Exemplul este distanța dintre obiecte dintr-un joc. Urmați fiecare versiune înainte de a trece la următoarea: fiecare îmbunătățire răspunde unei probleme scoase la iveală de versiunea anterioară.
@@ -139,7 +136,7 @@ void g()
 
 [00:07:14](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=434s) O variabilă întreagă păstrează numărul rezultat, nu o formulă care rulează din nou de fiecare dată când variabila este citită. „Doar un număr” descrie aceste variabile `int`; mai târziu, o structură va păstra o valoare grupată.
 
-[00:07:25](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=445s) [Parcursul valorii absolute](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=444s) are aceste dependențe:
+[Parcursul valorii absolute](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=444s) are aceste dependențe:
 
 ```cpp
 int x_dist = std::abs(x_player - x_enemy);
@@ -527,16 +524,16 @@ Furnizați o unitate care conține poziția acelui obiect și numele său de afi
 
 <!-- Evidence and reconciliation decisions:
 This fresh narrative preserves corrected meaning where the supplied points conflict with the recording. The coverage map routes those IDs to the corrected explanations; it must not be taken as endorsement of defective point wording.
-TP-005 names the top-left object incorrectly: it is a tree. Reopened frame inspection-e067352dbc7552bc2f9058e8-e158f36e6ca96974a8efe196-51bb403732ec31e6.png, actual 70.000s, sha256 [redacted].
+TP-005 names the top-left object incorrectly: it is a tree. Reopened frame inspection-e067352dbc7552bc2f9058e8-e158f36e6ca96974a8efe196-51bb403732ec31e6.png, actual 70.000s, sha256 28ed4dffcf73b3e2ae7ad9cd836297a2be11fa97d00effbe6d7bf38ec0ec95b0.
 TP-010 reverses the above-left relationship. The supplied primary caption gives enemy (3,2), player (1,1); with downward-positive y the player is above-left.
-TP-028 merges counting cells with output: only 3 and 5 print. Reopened frame inspection-70e86006645162c28db669f7-829a56aac0a5ee053abc85d5-6c90fcd78688f3a3.png, actual 371.000s, sha256 [redacted].
+TP-028 merges counting cells with output: only 3 and 5 print. Reopened frame inspection-70e86006645162c28db669f7-829a56aac0a5ee053abc85d5-6c90fcd78688f3a3.png, actual 371.000s, sha256 05d84fb46faccddc9e218d796ca00b3ac7758df2d6483b0729c34cb6df1e3845.
 TP-049/050 need the distinction between nested-scope shadowing and same-scope redefinition. TP-125/138/139 must not imply that struct argument order generally ceases to matter or that positional braces prevent swapped intended coordinates.
 TP-151 must read int result, Position inputs, consistent with the primary caption at 1744s.
-TP-176/181 misstate the text type and entity cleanup. Reopened frame inspection-dd29e4bda6ab44ae0739df89-556920dc2e9944ec2c60278d-d6982beaa25a5d25.png, actual 2111.000s, sha256 [redacted], shows Position and std::string_view. Reopened frame inspection-1ab17b72acbce81ac31ecaf2-c65cf70141c06e48119a73eb-8340037a0bbf048f.png, actual 2120.000s, sha256 [redacted], shows player/enemy arguments, not new entity types.
-New capture inspection-8ebd125d28012ab2306a284d-38ba238f4fd303a105c8c3b5-74fdd05c30718b12.png, actual 2205.000s, sha256 [redacted], establishes the named player's Unit construction.
-New capture inspection-b4aa54eea72b60cc05470ab6-62c788f4606d3836f9fe2252-5c0330de7949d338.png, actual 2225.000s, sha256 [redacted], is unfinished editing, not final source. A follow-up inspection at [00:37:07](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=2227s), frame inspection-40228c2334c72803c9ef768e-6554406e1bb9fb32c3e2eba1-c4c2f10f5caa5332.png, actual 2227.000s, sha256 [redacted], shows terminal scrollback including older diagnostics and output, so it cannot establish the final source.
-TP-188's successful run does not preserve the earlier second endpoint pair. Reopened frame inspection-c8fd960527a26f6f69f5f0da-d7ee873d392bba6702be13c1-0fea590930ce831a.png, actual 2231.166666s, sha256 [redacted], establishes latest output player/enemy 3 and player/tree 4. Final calls above are explicitly reconstructed, not an exact transcription of the unfinished 2225s frame.
-All frame receipts identify repository uniCourse_dataStructuresAndAlgorithms, upload 6JtlzvwhHr0, transcript sha256 [redacted]. Frames were inspected, not published as note assets.
+TP-176/181 misstate the text type and entity cleanup. Reopened frame inspection-dd29e4bda6ab44ae0739df89-556920dc2e9944ec2c60278d-d6982beaa25a5d25.png, actual 2111.000s, sha256 d1701ccdcb2d45a9e919ecf11cdc77680b4b874ae678829bd0bdbb7bbf2e51f8, shows Position and std::string_view. Reopened frame inspection-1ab17b72acbce81ac31ecaf2-c65cf70141c06e48119a73eb-8340037a0bbf048f.png, actual 2120.000s, sha256 5c756c3ccaeed91a5fc43436c218e6763384f1952399b937d37619e981786e92, shows player/enemy arguments, not new entity types.
+New capture inspection-8ebd125d28012ab2306a284d-38ba238f4fd303a105c8c3b5-74fdd05c30718b12.png, actual 2205.000s, sha256 f7ff5c0feb0093498df581848b99c42c0db34dc982bcf95a651b182cf01b4a20, establishes the named player's Unit construction.
+New capture inspection-b4aa54eea72b60cc05470ab6-62c788f4606d3836f9fe2252-5c0330de7949d338.png, actual 2225.000s, sha256 5b9319faccab730a40f7ba5a02d9c3cba1494cfa9429ace63f2f80530736016f, is unfinished editing, not final source. A follow-up inspection at [00:37:07](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=2227s), frame inspection-40228c2334c72803c9ef768e-6554406e1bb9fb32c3e2eba1-c4c2f10f5caa5332.png, actual 2227.000s, sha256 e4b4b752eac60779d7b5344cb7b5a142ad981d5363f21e01a35123c66aa288fb, shows terminal scrollback including older diagnostics and output, so it cannot establish the final source.
+TP-188's successful run does not preserve the earlier second endpoint pair. Reopened frame inspection-c8fd960527a26f6f69f5f0da-d7ee873d392bba6702be13c1-0fea590930ce831a.png, actual 2231.166666s, sha256 6909dbb2537af8a0336c2d03075b14f2f82c4dd91b199f5d0fa3b8799964ce2b, establishes latest output player/enemy 3 and player/tree 4. Final calls above are explicitly reconstructed, not an exact transcription of the unfinished 2225s frame.
+All frame receipts identify repository uniCourse_dataStructuresAndAlgorithms, upload 6JtlzvwhHr0, transcript sha256 a1e40177b6567a06e8994b38891d7ca6578de68c6faa38a125631928eb330b58. Frames were inspected, not published as note assets.
 Retained research's claims that no note exists and that the named conflicts have never been examined are historical and superseded by the inspected current note and this run's primary-source checks. Its coordinate-drift concern is resolved by the supplied caption's explicit counterfactual at 154-176s. Its uppercase-identifier inference is not evidence of exact source spelling; these samples deliberately normalize names.
 App-owned git_history returned no commits for test.cpp. The pinned doc.md was reopened and used only for its related stack explanation. The inspected function_example_1/main.cpp is an earlier void-call example, not the distance program; it cannot establish a recorded distance state. Exercise adding commits are likewise not code-state evidence. Research write scope was not granted; this comment retains the consequential reconciliation reasons.
 -->
