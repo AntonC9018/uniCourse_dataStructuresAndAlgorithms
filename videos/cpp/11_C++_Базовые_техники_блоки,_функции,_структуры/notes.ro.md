@@ -1,3 +1,6 @@
+> Această notă a fost generată de AI (gpt-6.1-sol) pe baza videoclipului asociat și poate conține greșeli. Verificați videoclipul și sursele citate atunci când acuratețea contează.
+> Traducerea în limba română a fost generată de AI (handy/muse-glimmer-1.5:latest) din nota în limba engleză și poate conține greșeli. Verificați nota originală atunci când acuratețea contează.
+
 # De la un calcul pe grilă la blocuri, funcții și structuri
 
 Această lecție dezvoltă trei moduri de a face un program C++ mai ușor de modificat: dăm calculațiilor pe termen scurt propriile blocuri, muncii repetate o funcție și datelor înrudite o structură. Exemplul este distanța dintre obiecte dintr-un joc. Urmați fiecare versiune înainte de a trece la următoarea: fiecare îmbunătățire răspunde unei probleme scoase la iveală de versiunea anterioară.
@@ -5,7 +8,7 @@ Această lecție dezvoltă trei moduri de a face un program C++ mai ușor de mod
 Acești termeni vor fi folosiți pe tot parcursul:
 
 - **Grilă, celulă, coordonată, indice și poziție:** o grilă este o aranjare dreptunghiulară de celule. O coordonată întreagă identifică o locație pe o axă; un indice este poziția sa numerotată, începând de la zero aici. O poziție combină x și y.
-- **Număr întreg, scalar, tip și variabilă:** un număr întreg este un număr natural sau zero, cu semn; `int` este tipul de întreg folosit aici. Un tip descrie felul valorii stocate. O variabilă este un obiect numit care păstrează o valoare; un scalar, cum ar fi un întreg, păstrează o singură valoare, nu un grup de câmpuri.
+- **Număr întreg, scalar, tip și variabilă:** un număr întreg este un număr fără parte fracționară, cu semn; `int` este tipul de întreg folosit aici. Un tip descrie felul valorii stocate. O variabilă este un obiect numit care păstrează o valoare; un scalar, cum ar fi un întreg, păstrează o singură valoare, nu un grup de câmpuri.
 - **Declarație, alocare, inițializare și atribuire:** o declarație introduce o variabilă, alocarea îi rezervă spațiu de stocare, inițializarea îi dă valoarea inițială, iar atribuirea scrie o valoare nouă într-o variabilă existentă.
 - **Valoare absolută și distanță Manhattan:** valoarea absolută este mărimea fără direcție sau semn. Adunarea diferențelor absolute pe două axe dă distanța Manhattan: numărul minim de deplasări de câte o celulă, orizontale și verticale, pe o grilă fără obstacole.
 - **Expresie, evaluare, operator și operand:** o expresie descrie o calculare; evaluarea obține valoarea ei. Un operator acționează asupra operanzilor, cum ar fi cele două valori folosite de scădere. Expresiile pot fi imbricate în alte expresii.
@@ -37,7 +40,7 @@ Domeniul este acest calcul mic și execuția lui, nu un joc complet sau o implem
 
 [00:01:27](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=87s) Punând jucătorul în stânga, deplasarea orizontală se inversează. Totuși, durează o deplasare orizontală și două verticale. Calculul trebuie să numere deplasarea la fel în ambele direcții.
 
-## Derivarea unei distanțe independentă de direcție
+## Derivarea unei distanțe independente de direcție
 
 [00:01:41](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=101s) Lucrăm pe fiecare axă separat, apoi adunăm numerele. [00:02:15](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=135s) În următoarea aranjare inamicul este `(3, 2)`, iar jucătorul este `(1, 1)`. Inamic minus jucător dă `3 - 1 = 2` orizontal și `2 - 1 = 1` vertical: trei pași. Cu această convenție de coordonate, jucătorul este deasupra și la stânga inamicului.
 
@@ -57,7 +60,7 @@ distance = |xA - xB| + |yA - yB|
 <details>
 <summary>Ar fi suficient să luăm valoarea absolută doar după adunarea diferențelor cu semn?</summary>
 
-Nu. Suma cu semn este unu, a cărei valoare absolută este tot unu. Luați valoarea absolută pe axa fiecăreia separat, ca cele două numere să nu se poată anula.
+Nu. Suma cu semn este unu, a cărei valoare absolută este tot unu. Luați valoarea absolută pe fiecare axă separat, ca cele două numere să nu se poată anula.
 
 </details>
 
@@ -148,7 +151,7 @@ int x_dist = std::abs(x_player - x_enemy);
 1. [00:07:24](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=444s) Expresia exterioară este un apel către `abs`. Parantezele conțin expresia imbricată care furnizează argumentul său.
 2. [00:07:38](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=458s) Argumentul trebuie să aibă o valoare înainte ca `abs` să poată opera asupra lui.
 3. [00:07:45](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=465s) Scăderea este un **operator** cu doi **operanzi**, stâng și drept. Fiecare operand ar putea conține el însuși expresii mai profunde.
-4. [00:08:01](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=481s) Aici operanzii sunt variabile: citirile la execuție obțin valorile curente din stocarea lor, unu și trei. Scăderea lucrează deci pe numere reale.
+4. [00:08:01](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=481s) Aici operanzii sunt variabile: citirile la execuție obțin valorile curente din stocarea lor, unu și trei. Scăderea lucrează deci pe numere concrete.
 5. [00:08:23](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=503s) Diferența, minus doi, devine argumentul funcției.
 6. [00:08:37](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=517s) Valoarea absolută produce doi, completând inițializatorul.
 
@@ -160,7 +163,7 @@ int x_dist = std::abs(x_player - x_enemy);
 
 [00:10:18](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=618s) Închidem un calcul într-un **bloc**, un grup de instrucțiuni între acolade. **Domeniul** său limitează unde pot fi folosite numele declarate. Încercarea de a se referi la acele nume ulterior dă un diagnostic de variabilă indisponibilă.
 
-[00:10:39](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=639s) Închiderea a totului ascunde și rezultatul necesar pentru tipărire. Păstrați acel rezultat în exterior:
+[00:10:39](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=639s) Închiderea tuturor în bloc ascunde și rezultatul necesar pentru tipărire. Păstrați acel rezultat în exterior:
 
 1. Declarați rezultatul înainte de blocul de calcul.
 2. Declarați intermediarii în interiorul blocului.
@@ -253,7 +256,7 @@ int dist_tree_enemy =
 
 [00:16:07](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=967s) Numele nu se potrivesc la execuție. Primul argument furnizează primului parametru, și așa mai departe, ceea ce face esențială ordinea declarației.
 
-[00:16:14](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=974s) Ținerea detaliată a memoriei este amânată la exemplul mai mic de mai jos. [00:16:16](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=976s) Principiul este **transmiterea prin valoare**: parametrii sunt variabile locale obișnuite, separate. [00:16:21](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=981s) Argumentele furnizează valorile lor inițiale, deci modificarea ulterioară a unui parametru întreg nu ar modifica întregului apelant.
+[00:16:14](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=974s) Ținerea detaliată a memoriei este amânată la exemplul mai mic de mai jos. [00:16:16](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=976s) Principiul este **transmiterea prin valoare**: parametrii sunt variabile locale obișnuite, separate. [00:16:21](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=981s) Argumentele furnizează valorile lor inițiale, deci modificarea ulterioară a unui parametru întreg nu ar modifica nicio variabilă a apelantului.
 
 [00:16:26](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=986s) Corpul operează pe acele locale în mod normal. [00:16:32](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=992s) Conțin aceleași numere ca variabilele apelantului, pentru că copiile le-au inițializat. [00:16:37](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=997s) Valorile inițiale egale fac ca același algoritm să producă același răspuns. [00:16:41](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=1001s) Argumente diferite pot acum reutiliza aritmetica fără a o duplica.
 
@@ -409,7 +412,7 @@ Urmați apelul folosind aceste valori grupate:
 9. [00:30:16](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=1816s) Reutilizați același corp: creați intermediari orizontal și vertical, calculați doi și unu, evaluați expresia de întoarcere la trei și încheiați duratele de viață locale ale apelului. Înregistrarea continuă acest parcurs până la întoarcere la [00:31:23](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=1883s).
 10. [00:31:23](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=1883s) Trei călătorește înapoi ca rezultat și este stocat în apelant. Variabilele locale ale apelatului nu supraviețuiesc ca variabile ale apelantului.
 
-[00:31:35](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=1895s) O poziție întreagă împiedică împletirea accidentală a coordonatelor din obiecte diferite de interfața cu patru întregi. [00:31:44](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=1904s) Face, de asemenea, modelul intenționat vizibil: cele două coordonate ale fiecărui obiect sunt o unitate de date.
+[00:31:35](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=1895s) O poziție completă împiedică împletirea accidentală a coordonatelor din obiecte diferite de interfața cu patru întregi. [00:31:44](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=1904s) Face, de asemenea, modelul intenționat vizibil: cele două coordonate ale fiecărui obiect sunt o unitate de date.
 
 ## Extragerea acțiunii de tipărire
 
@@ -421,7 +424,7 @@ Urmați apelul folosind aceste valori grupate:
 
 [00:33:31](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=2011s) O procedură efectuează o acțiune, sau **efect secundar**. Aici scrie în **consolă**, ieșirea de text a programului. Alte proceduri ar putea schimba memoria sau interacționa cu sistemul de operare. [00:33:55](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=2035s) Tipărirea este o ieșire observabilă, dar distinctă de o valoare de întoarcere: acest apel void nu furnizează niciun întreg care ar putea inițializa o variabilă rezultat.
 
-[00:34:00](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=2040s) Intrările sale sunt două poziții și două nume. [00:34:09](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=2049s) Declarați tipul fiecărui parametru explicit. [00:34:13](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=2053s) Numiiți parametrii după conținutul lor, folosind nume de poziții în loc de litere inexplicate. [00:34:22](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=2062s) Înlocuiți coordonatele și numele hardcodate din interiorul corpului cu aceste intrări.
+[00:34:00](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=2040s) Intrările sale sunt două poziții și două nume. [00:34:09](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=2049s) Declarați tipul fiecărui parametru explicit. [00:34:13](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=2053s) Numiți parametrii după conținutul lor, folosind nume de poziții în loc de litere inexplicate. [00:34:22](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=2062s) Înlocuiți coordonatele și numele hardcodate din interiorul corpului cu aceste intrări.
 
 Codul inspectat la [00:35:11](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=2111s), decodat la 2111.000 de secunde, folosește `std::string_view` pentru nume. O **vizualizare de șir** se referă la text existent; un **literal de șir** între ghilimele, cum ar fi `"player"`, furnizează acel text aici. Acesta nu este un `std::string` deținător. O versiune simplificată este:
 
@@ -439,7 +442,7 @@ void calcAndShowDist(Position a_pos, Position b_pos,
 }
 ```
 
-`std::cout << value` scrie o valoare în fluxul consolei. Împachetarea pieselor construiește propoziția, iar `'\n'` încheie linia.
+`std::cout << value` scrie o valoare în fluxul consolei. Legarea pieselor în lanț construiește propoziția, iar `'\n'` încheie linia.
 
 [00:34:30](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=2070s) Cele patru argumente trebuie totuși furnizate în ordinea declarată. Gruparea fiecărei poziții cu numele ei ar putea reduce acest risc, dar extragerea lasă inițial acest lucru deoparte pentru a continua rapid. [00:34:59](https://www.youtube.com/watch?v=6JtlzvwhHr0&t=2099s) Această grupare ulterioară rămâne o opțiune de design și este implementată în continuare.
 
